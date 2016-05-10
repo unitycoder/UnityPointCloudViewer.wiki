@@ -1,4 +1,4 @@
-# PointCloud2Binary instructions
+# PointCloud2Binary
 
 ## Settings
 ![unity_pointcloud2binary](https://cloud.githubusercontent.com/assets/5438317/15097369/86993440-154b-11e6-8ca1-733ed2a927dc.jpg)
