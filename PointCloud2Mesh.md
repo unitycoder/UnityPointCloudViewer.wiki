@@ -8,10 +8,10 @@
 - Filename & size is displayed under this field
 
 ### Import settings
-- Read RGB values
-- Read intensity value
-- Read normal values (PLY)
-- Scale values : (Scaling Multiplier)
+- Read RGB values : Reads color values (usually expected to be in this order X Y Z R G B)
+- Read intensity value : Reads intensity value (usually expected to be in this order X Y Z I)
+- Read normal values (PLY) : Reads vertex normals and assigns them to output mesh, only supported on PLY format currently
+- Scale values : multiplies XYZ values with given value (for scaling between millimeters / meters etc)
 - Flip Y & Z values : In Unity Y is UP
 - Auto-offset near 0,0,0 : If the first row of your data is for example “10.1192 5.2643 0.5481”, then we’ll use that as an offset value, first point location becomes: X-10.1192=0, Y-5.2643=0, Z-0.5481=0 and later points will have this same offset subtracted from XYZ data, so the cloud will be nearer to 0,0,0 position in scene
 - Add Manual Offset : You can also add manual offset, that value is subtracted from XYZ data
