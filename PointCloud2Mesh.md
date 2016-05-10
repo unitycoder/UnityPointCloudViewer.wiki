@@ -22,5 +22,6 @@
 - Decimate points : Removes every Nth point *You should rather use real point cloud filtering tools to create evenly distributed points (like the filters in Catia)
 
 ### Mesh Output Settings
-
+- Vertices per mesh : 65000 is the maximum vertices on a single mesh object
+- Mesh material : For meshes, you should use the non-dx11 materials, or you can test any other materials and shaders also. Shader needs to support vertex colors, if you want to see point cloud in colors.
 
