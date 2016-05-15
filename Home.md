@@ -1,4 +1,5 @@
-Welcome to the UnityPointCloudViewer wiki!
+Welcome to the UnityPointCloudViewer wiki! <br>
+*View Topics on that right sidebar or below ---------------------------->
 
 # Instructions
 - [PointCloud2Binary settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Binary)
