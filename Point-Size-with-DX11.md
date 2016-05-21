@@ -8,4 +8,4 @@ And here with DX11 shader (supports "size" by billboarding each point)
 
 ### Where to get those DX11 Quad/Tri shaders?
 DX11 point size shader's are located in: PointCloudTools/Materials/Shaders/Extras/ <br>
-(you can download latest versions from that link page)
+You can download latest versions from that link page (save them and copy to your project folder)
