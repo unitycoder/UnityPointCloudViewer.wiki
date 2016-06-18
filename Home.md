@@ -7,6 +7,7 @@ Welcome to the UnityPointCloudViewer wiki! <br>
 
 # Tutorials
 - [Stanford Dragon Importing](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Tutorial:-Import-Stanford-Dragon-Point-Cloud)
+- [Using ShowHeaderData-Tool](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Using-ShowHeaderDataHelper-tool)
 
 # FAQ
 - [FAQ](https://github.com/unitycoder/UnityPointCloudViewer/wiki/FAQ)
