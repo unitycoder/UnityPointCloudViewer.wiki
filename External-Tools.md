@@ -1,4 +1,5 @@
 For converting, processing and viewing outside unity
 
 ### Converters
-- LAZ to LAS : http://www.cs.unc.edu/~isenburg/lastools/
+- Faro Scene LT: http://www.faro.com/faro-3d-app-center/stand-alone-apps/scene-lt (multiple formats to XYZ/PTS)
+- LasTools: http://www.cs.unc.edu/~isenburg/lastools/ (LAZ to LAS)
