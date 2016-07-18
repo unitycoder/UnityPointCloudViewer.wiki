@@ -11,8 +11,12 @@ Welcome to the UnityPointCloudViewer wiki! <br>
 - [PointCloud2Binary settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Binary)
 - [PointCloud2Mesh settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Mesh)
 
+# Supported File Formats
+- [Import Formats](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats)
+
+
 # FAQ
 - [FAQ](https://github.com/unitycoder/UnityPointCloudViewer/wiki/FAQ)
 
 # External Tools
-- [External Tools](http://www.cs.unc.edu/~isenburg/lastools/)
+- [External Tools](https://github.com/unitycoder/UnityPointCloudViewer/wiki/External-Tools)
