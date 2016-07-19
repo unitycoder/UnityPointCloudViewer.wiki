@@ -1,4 +1,4 @@
-FaroScene LT is a free point cloud viewer
+FaroScene LT is a free point cloud viewer<br>
 Download: http://www.faro.com/faro-3d-app-center/stand-alone-apps/scene-lt
 
 ### Supported Import Formats
