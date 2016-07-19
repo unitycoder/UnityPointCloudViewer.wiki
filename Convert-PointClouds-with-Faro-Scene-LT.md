@@ -17,3 +17,11 @@ Faro Laser Scan Files, E57, Leica PTZ, PTX, XYZ
 - Click Export
 
 Now you can bring that saved .xyz file into your unity project, and use Unity PointCloud viewer & Tools with it
+
+### Viewing Files
+If you want to see the cloud first in FaroSceneLT, then:
+- Right Click over the point cloud item in the list
+- Select Operations/PointCloudTools/Create Scan PointCloud
+- It ask for save changes or create project, save it somewhere
+- Click OK in the next dialog (or play with the settings if you want to)
+- After finished processing, double click the point cloud filename in Structure list to open 3D viewer
