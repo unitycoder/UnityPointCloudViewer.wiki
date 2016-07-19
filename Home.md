@@ -6,6 +6,7 @@ Welcome to the UnityPointCloudViewer wiki! <br>
 - [Stanford Dragon Importing](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Tutorial:-Import-Stanford-Dragon-Point-Cloud)
 - [Using ShowHeaderData-Tool](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Using-ShowHeaderDataHelper-tool)
 - [Viewing Multiple DX11 PointClouds](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Viewing-Multiple-DX11-Point-Clouds)
+- [Convert PointClouds with Faro Scene LT](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Convert-PointClouds-with-Faro-Scene-LT)
 
 # Settings
 - [PointCloud2Binary settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Binary)
