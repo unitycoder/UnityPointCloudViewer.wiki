@@ -18,7 +18,7 @@ Welcome to the UnityPointCloudViewer wiki! <br>
 
 
 # FAQ
-- [Troubleshooting issues] https://github.com/unitycoder/UnityPointCloudViewer/wiki/Troubleshooting
+- [Troubleshooting issues](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Troubleshooting)
 - [FAQ](https://github.com/unitycoder/UnityPointCloudViewer/wiki/FAQ)
 
 # External Tools
