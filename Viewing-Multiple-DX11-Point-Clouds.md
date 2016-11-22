@@ -1,3 +1,8 @@
+New:
+- V1.8+ and later versions, there is example scene included to load multiple clouds.
+
+
+**Old instructions to manually load multiple clouds**
 - Open BinaryViewerDX11.scene
 - Select "@BinaryViewer" gameobject from hierarchy
 - Duplicate it (ctrl+D)
