@@ -22,5 +22,6 @@
 - DX11 version doesn't, but the Mesh version works
 
 ### Does this work on WebGL player?
-- Not tested recently, but DX11 version certainly wouldn't work, mesh version didn't work either when tried last time
+- DX11 version wont work
+- Point Mesh version seems to work with WebGL2.0
 
