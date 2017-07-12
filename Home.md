@@ -13,6 +13,9 @@ Welcome to the UnityPointCloudViewer wiki! <br>
 - [PointCloud2Binary settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Binary)
 - [PointCloud2Mesh settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Mesh)
 
+# Shaders
+- [Reference images](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Shaders) of the included shaders
+
 # Supported File Formats
 - [Import Formats](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats)
 
