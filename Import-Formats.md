@@ -1,7 +1,7 @@
 ### DX11 Converter ###
--  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY), PTS, PCD (ASCII)
+-  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY, pointDataRecordFormat: 2 & 3, v1.2-1.4), PTS, PCD (ASCII)
 - *Raw point cloud is converted to custom binary first then can use viewer script to load it faster
 
 ### Mesh Converter ###
--  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY), PTS, PCD (ASCII)
+-  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY, pointDataRecordFormat: 2 & 3, v1.2-1.4), PTS, PCD (ASCII)
 - *Raw point cloud is split into multiple unity mesh assets
