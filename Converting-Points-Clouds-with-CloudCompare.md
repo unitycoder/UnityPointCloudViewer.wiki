@@ -13,7 +13,7 @@
 - Optionally you can save as filename.cgo and enable [x] Number of points, to make conversion faster (no need to calculate points first)
 
 ### Export Settings for .LAS
-- Can use original resolution (haven't tested option options here)
+- Can use original resolution (haven't tested other options)
 - ![image](https://user-images.githubusercontent.com/5438317/37086934-d547d014-2233-11e8-9a9e-b9cb241846b5.png)
 
 ### Export Settings for PLY Mesh
