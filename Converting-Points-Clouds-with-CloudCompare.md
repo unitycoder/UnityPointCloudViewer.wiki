@@ -1,7 +1,7 @@
 - Open your point cloud file with CloudCompare
 - Select it from the DB Tree list (list of loaded point clouds)
 - Click Save icon (or from menu File/Save)
-- Select one of the Unity PointCloud plugin supported formats
+- Select one of the Unity PointCloud plugin supported formats https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats
 
 ### Export Settings for Ascii Cloud 
 - You can adjust coordinates precision
