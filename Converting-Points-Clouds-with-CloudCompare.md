@@ -9,6 +9,13 @@
 - Separator: Space
 - Order: [ASC] point, color, SF(s), normal
 - Don't enable the rest: [ ] Columns title, [ ] Number of points, [ ]  Save colors as float values
-![image](https://user-images.githubusercontent.com/5438317/37086269-1d6c9a16-2232-11e8-8677-e27e39317d4d.png)
+- ![image](https://user-images.githubusercontent.com/5438317/37086269-1d6c9a16-2232-11e8-8677-e27e39317d4d.png)
 - Optionally you can save as filename.cgo and enable [x] Number of points, to make conversion faster (no need to calculate points first)
 
+### Export Settings for .LAS
+- Can use original resolution (haven't tested option options here)
+- ![image](https://user-images.githubusercontent.com/5438317/37086934-d547d014-2233-11e8-9a9e-b9cb241846b5.png)
+
+### Export Settings for PLY Mesh
+- Select ASCII format
+- ![image](https://user-images.githubusercontent.com/5438317/37087010-04e73562-2234-11e8-9fb5-965710ec6c6a.png)
