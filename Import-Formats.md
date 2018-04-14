@@ -5,3 +5,7 @@
 ### Mesh Converter ###
 -  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY, pointDataRecordFormat: 2 & 3, v1.2-1.4), PTS, PCD (ASCII)
 - *Raw point cloud is split into multiple unity mesh assets
+
+### Runtime Viewer ###
+- XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), PTS, PCD (ASCII)
+- NOTE: LAS is not yet supported in runtime parser, i can add it if needed
