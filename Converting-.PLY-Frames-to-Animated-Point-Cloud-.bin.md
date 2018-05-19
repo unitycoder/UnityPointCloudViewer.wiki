@@ -12,6 +12,7 @@ https://www.dropbox.com/s/itil42g255u7ali/uPointCloudTools5b.zip?dl=0
 - Copy your.bin file to unity project, for example Assets/StreamingAssets/your.bin
 - Open BinaryViewerDX11.scene (from PointCloudTools/PointCloudBinaryViewerDX11/Scenes)
 - Select "@BinaryViewer" gameobject from scene
-- Set your file path into FileName - field, for example "StreamingAssets/your.bin"
-- Check that you have some proper DX11 material attached to @BinaryViewer, CloudMaterial-field (for example "PointCloudColorSizeDX11v2.mat")
+    - Set your file path into FileName - field, for example "StreamingAssets/your.bin"
+    - Toggle [x] Is Animated, to play animated cloud
+    - Check that you have some proper DX11 material attached to @BinaryViewer, CloudMaterial-field (for example "PointCloudColorSizeDX11v2.mat")
 - Hit play to test
