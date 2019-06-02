@@ -1,5 +1,10 @@
 # Troubleshooting
 
+### Error message when loading .bin file
+<pre>filename.bin cannot be opened with ReadAllBytes(), it might be too large >2gb UnityEngine.Debug:LogError(Object)</pre>
+
+Limitation in the readallbytes, but in the next update (around summer 2019) can load these larger files too.
+https://github.com/unitycoder/UnityPointCloudViewer/issues/1
 
 ### My .CGO format data conversion has some problems
 
