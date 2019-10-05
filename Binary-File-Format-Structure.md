@@ -1,4 +1,4 @@
-Normal .bin data (not brekel format)
+Default custom .bin data (not brekel format or CloudCompare .bin)
 
 ### EXAMPLE ###
     01 B5 E5 26 00 01 30 4C
@@ -22,7 +22,30 @@ Normal .bin data (not brekel format)
 - float B (optional)
 - (repeat for all points)
 
--------------------
+--------------------------------------
+
+Custom (v2) .ucpc binary format
+
+### EXAMPLE ###
+(TODO)
+
+### HEADER ###
+- string magic_string : 4 bytes : value = "ucpc"
+- bool binary_version : 1 byte : value = 2
+- bool contains_rgb : 1 byte
+- int pointcount : 4 bytes
+- float bounds_min_x : 4 bytes
+- float bounds_min_y : 4 bytes
+- float bounds_min_z : 4 bytes
+- float bounds_max_x : 4 bytes
+- float bounds_max_y : 4 bytes
+- float bounds_max_z : 4 bytes
+
+### DATA ###
+(TODO)
+
+--------------------------------------
+
 
 ### BREKEL OUTPUT .BIN FORMAT ###
 
