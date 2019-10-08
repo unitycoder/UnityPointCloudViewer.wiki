@@ -1,4 +1,4 @@
-Default custom .bin data (not brekel format or CloudCompare .bin)
+## Default custom .bin data (not brekel format or CloudCompare .bin)
 
 ### EXAMPLE ###
     01 B5 E5 26 00 01 30 4C
@@ -8,7 +8,7 @@ Default custom .bin data (not brekel format or CloudCompare .bin)
     69 40 DC 46 13 40 1E A7
     C8 3F FC FB 7B 3F F8 F7
 
-### HEADER ###
+### HEADER 5 bytes ###
 - byte version (0 or 1 for normal point cloud data, 0 is the original first version, use 1 for now)
 - int32 totalPoints (total amount of points in this file
 - bool containsRGB (true or false, if RGB data is included
@@ -24,12 +24,17 @@ Default custom .bin data (not brekel format or CloudCompare .bin)
 
 --------------------------------------
 
-Custom (v2) .ucpc binary format
+## Custom (v2) .ucpc binary format
 
 ### EXAMPLE ###
-(TODO)
+    75 63 70 63 02 01 61 e4
+    20 00 e3 53 b9 c0 78 b7
+    d2 bd 67 66 14 c1 4f 58
+    bd 40 7e 00 82 3e 38 be
+    03 41 a7 22 b6 c0 8d 62
+    13 d0 0e 3f 94 08 f1 e4
 
-### HEADER ###
+### HEADER 34 Bytes ###
 - string magic_string : 4 bytes : value = "ucpc"
 - bool binary_version : 1 byte : value = 2
 - bool contains_rgb : 1 byte
@@ -42,7 +47,14 @@ Custom (v2) .ucpc binary format
 - float bounds_max_z : 4 bytes
 
 ### DATA ###
-(TODO)
+- float x
+- float y
+- float z
+(rest of the XYZ values one by one)
+- float R (optional)
+- float G (optional)
+- float B (optional)
+(rest of the RGB values one by one)
 
 --------------------------------------
 
