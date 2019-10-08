@@ -1,5 +1,5 @@
 New:
-- V1.8+ and later versions, there is example scene included to load multiple clouds.
+- V1.8+ and later versions, there is example scene included to load multiple clouds : PointCloud-LoadMultipleClouds.scene
 
 
 **Old instructions to manually load multiple clouds**
