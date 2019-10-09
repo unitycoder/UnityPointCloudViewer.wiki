@@ -16,4 +16,5 @@ Test this feature with the example scene: PointCloud-DynamicResolution.scene
 Using the new *.ucpc format
 - you can disable [x] Read Whole Cloud and set initial point count that you want to load. (to make initial loading much faster).
 - Then using the Dynamic Resolution script above, when you increase point count, more points gets loaded into memory
+
 ![image](https://user-images.githubusercontent.com/5438317/66496926-5dd15400-eac4-11e9-9352-50785f6c3863.png)
