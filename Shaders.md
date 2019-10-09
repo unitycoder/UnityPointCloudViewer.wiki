@@ -2,6 +2,11 @@ Material (Shader) Reference images **Not all shaders are included here yet!
 
 ### DX11 Shaders ###
 
+- UnityCoder/PointCloud/DX11/Uber
+    - ![image](https://user-images.githubusercontent.com/5438317/66497441-2911cc80-eac5-11e9-896d-05e3e94ee95c.png)
+    - Adds more options in the shader material (can toggle/adjust them at runtime)
+    - ![image](https://user-images.githubusercontent.com/5438317/66497532-49da2200-eac5-11e9-8d0b-0cc824d0b9a4.png)
+
 - UnityCoder/PointCloud/DX11/Color 
     - ![Color](https://user-images.githubusercontent.com/5438317/28123708-59c5ff02-672a-11e7-88a1-c4c08e41735f.jpg)
     - uses point RGB color
