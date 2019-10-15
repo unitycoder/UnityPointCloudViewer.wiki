@@ -1,6 +1,12 @@
-SAMPLE DATA
+## SAMPLE DATA
+
 - .ply : http://graphics.stanford.edu/data/3Dscanrep/
-- .las : http://www.liblas.org/samples/
 - .e57 : http://www.libe57.org/data.html
 - .e57 : http://data.duraark.eu/#ifc
-- .??? : http://kos.informatik.uni-osnabrueck.de/3Dscans/
+- (many) : https://www.navvis.com/m6-pointclouds
+- .las : https://www.usna.edu/Users/oceano/pguth/md_help/rabat_courses/geology_lidar_sampler_lab.html
+- .lidata : https://greenvalleyintl.com/sample-data/
+- (many) : http://pointclouds.org/media/
+- ??? : http://pointcloudwarehouse.com/sitemap.html
+- .laz : https://environment.data.gov.uk/DefraDataDownload/?Mode=survey
+- ??? : https://github.com/faridcher/faridcher.github.io/blob/master/uploads/SE/LiDar%20Sources.csv
