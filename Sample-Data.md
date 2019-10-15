@@ -10,3 +10,4 @@
 - ??? : http://pointcloudwarehouse.com/sitemap.html
 - .laz : https://environment.data.gov.uk/DefraDataDownload/?Mode=survey
 - ??? : https://github.com/faridcher/faridcher.github.io/blob/master/uploads/SE/LiDar%20Sources.csv
+- (many) : https://github.com/Yochengliu/awesome-point-cloud-analysis#---datasets
