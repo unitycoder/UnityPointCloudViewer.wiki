@@ -1,6 +1,9 @@
-For converting, processing and viewing outside unity
+### Commandline Tools
+[PlyConverter](https://www.dropbox.com/s/7vxv6f1r1aljoh5/PlyConverter10.zip?dl=0): Converts PLY files (ascii/binary) into *.ucpc format (v2)
+- access help: plyconverter.exe -?
+- basic conversion (outputs file into same folder with *.ucpc extension): plyconverter.exe -input=c:\your\file.ply
 
-### Converters
+### External tools
 - MeshLab: http://www.meshlab.net/
 - Cloud Compare: http://www.danielgm.net/cc/
 - Faro Scene LT: http://www.faro.com/faro-3d-app-center/stand-alone-apps/scene-lt (multiple formats to XYZ/PTS)
