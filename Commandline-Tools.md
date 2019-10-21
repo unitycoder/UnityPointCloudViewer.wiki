@@ -51,7 +51,7 @@ converts, flips y & z values, and autooffsets near 0,0,0 (same way like the bina
 
 
 
-### EXTERNAL LICENCES
+### EXTERNAL LICENSES
 ---
 These Applications use 3rd party libraries:
 
