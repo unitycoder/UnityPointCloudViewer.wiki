@@ -14,7 +14,7 @@ This page is for developers who would like to write their own converters/tools t
 
 --------------------
 
-### *.tiles (v#) Exporter Examples
+### *.tiles (v3) Exporter Examples
 
 # Using C#
 (WIP)
