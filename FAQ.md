@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+### Does this work with VR and Mobile VR devices?
+- Yes.
+- For mobile vr devices, you can use point mesh converter (not the DX11 viewer)
+
 ### I converted point cloud, but cannot see anything on screen?
 - Check if your Unity titlebar has text "`<DX11>`", if it says "`<DX11 on DX10GPU>`" that won't work
 - Also set your Camera background to white, just in case the points are black
@@ -23,5 +27,5 @@
 
 ### Does this work on WebGL player?
 - DX11 version wont work
-- Point Mesh version seems to work with WebGL2.0
+- Point Mesh version seems to have some issues?
 
