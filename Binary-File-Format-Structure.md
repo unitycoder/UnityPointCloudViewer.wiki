@@ -36,8 +36,8 @@
 
 ### HEADER 34 Bytes ###
 - string magic_string : 4 bytes : value = "ucpc"
-- bool binary_version : 1 byte : value = 2
-- bool contains_rgb : 1 byte
+- bool binary_version : 1 byte (should be set to 2)
+- bool contains_rgb : 1 byte (should be set to true and must include color data)
 - int pointcount : 4 bytes
 - float bounds_min_x : 4 bytes
 - float bounds_min_y : 4 bytes
