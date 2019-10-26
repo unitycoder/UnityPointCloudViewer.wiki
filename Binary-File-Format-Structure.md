@@ -34,6 +34,9 @@
     03 41 a7 22 b6 c0 8d 62
     13 d0 0e 3f 94 08 f1 e4
 
+![unitycoder-binary-v2-header](https://user-images.githubusercontent.com/5438317/67618664-ec4f1080-f7fa-11e9-8a89-70259d331fbd.png)
+
+
 ### HEADER 34 Bytes ###
 - string magic_string : 4 bytes : value = "ucpc"
 - bool binary_version : 1 byte (should be set to 2)
