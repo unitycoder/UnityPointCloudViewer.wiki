@@ -3,7 +3,7 @@
 - Click Save icon (or from menu File/Save)
 - Select one of the Unity PointCloud plugin supported formats https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats
 
-### Export Settings for Ascii Cloud 
+### Export Settings for Ascii
 - You can adjust coordinates precision
 - Scalar precision: not used by the plugin
 - Separator: Space
@@ -11,6 +11,11 @@
 - Don't enable the rest: [ ] Columns title, [ ] Number of points, [ ]  Save colors as float values
 - ![image](https://user-images.githubusercontent.com/5438317/37086269-1d6c9a16-2232-11e8-8677-e27e39317d4d.png)
 - Optionally you can save as filename.cgo and enable [x] Number of points, to make conversion faster (no need to calculate points first)
+
+### Export Settings for .PTS
+- For .pts files need to enable that: [x] number of points (separate line)
+- ![image](https://user-images.githubusercontent.com/5438317/67884775-0f592780-fb4f-11e9-94e0-bc2bf8b7bb35.png)
+
 
 ### Export Settings for .LAS
 - Can use original resolution (haven't tested other options)
