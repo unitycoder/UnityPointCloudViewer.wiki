@@ -3,6 +3,9 @@
 ## PLY CONVERTER
 [PlyConverter](https://www.dropbox.com/s/ntuytt9o3y6as35/PlyConverter11.zip?dl=0): Converts PLY files (ascii/binary) into *.ucpc format (v2)
 
+*Note: currently ply reader fails with files that dont have property list defined in header
+ ([more info](http://vtk.1045678.n5.nabble.com/vtk-PLY-reader-errors-td5732777.html))
+
     > plyconverter -input=yourfile.ply
 converts file to v2 and saves into same folder as input file (with *.ucpc extension)
 
