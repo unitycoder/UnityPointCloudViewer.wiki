@@ -2,6 +2,8 @@
 
 This page is for developers who would like to write their own converters/tools to save data into UnityCoder PointCloud Viewer.
 
+See also [Binary Format Structure](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure)
+
 --------------------
 
 ## *.ucpc (v2) Exporter Examples
