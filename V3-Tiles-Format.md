@@ -21,6 +21,9 @@
 - LOD Steps = how smoothly the point decrease will happen (100 is usually a good value)
 - ![image](https://user-images.githubusercontent.com/5438317/68071714-a8718380-fd85-11e9-8310-d4b8400f5d42.png)
 
+### API
+PointCloudViewerTilesDX11:
+- GetBounds() : returns whole cloud bounds
 
 ### Converter Window
 ![image](https://user-images.githubusercontent.com/5438317/68071112-ca680780-fd7f-11e9-851f-028714a9dde7.png)
