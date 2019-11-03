@@ -14,6 +14,8 @@
 ### Import settings
 - Read RGB values : Reads color data (if included in the file and if supported in selected import format)
     - Note: V2 and V3 formats require RGB data (otherwise cloud is black or might not load)
+- Read INT/REF : Only visible for .PTS. Allows reading intensity or reflectivity value. This can be useful with gradient shader to map that intensity into color range.
+    - Additional 0-255 toggle appears, if enabled, intensity range is expected to be in 0-255 range. Otherwise  -2048 to 2047 is expected.
 - Scale values : multiplies XYZ values with given value (used for scaling points into meters)
 - Flip Y & Z values : In Unity Y is UP, so need to swap the values
 - Auto-offset near 0,0,0 : If the first row of your data is for example “10.1192 5.2643 0.5481”, then we’ll use that as an offset value, first point location becomes: X-10.1192=0, Y-5.2643=0, Z-0.5481=0 and later
