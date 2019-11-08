@@ -15,6 +15,12 @@ converts, and outputs into that folder (with same filename.ucpc extension)
     > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
 
+### Release Notes LASConverter (v1.1)
+- Now compiled as a x64 application (to allow reading large clouds)
+- Now supports exporting into v3 format
+
+----------------------------
+
 ## PLY CONVERTER
 [PlyConverter](https://www.dropbox.com/s/ntuytt9o3y6as35/PlyConverter11.zip?dl=0): Converts PLY files (ascii/binary) into *.ucpc format (v2)
 
