@@ -18,6 +18,7 @@ converts, scales, and reads only first 10000 points (good for testing if scale i
 ### Release Notes LASConverter (v1.1)
 - Now compiled as a x64 application (to allow reading large clouds)
 - Now supports exporting into v3 format
+- Added randomize option to allow dynamic resolution to be used in viewer
 
 ----------------------------
 
