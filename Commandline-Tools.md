@@ -1,5 +1,20 @@
 ### Commandline Tools
 
+## LAS/LAZ CONVERTER (Recommended)
+[LasConverter](https://www.dropbox.com/s/8nkzbq5ap7nm27e/LasConverter11.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+
+    > LasConverter ?
+Display available parameters
+
+    > LasConverter -input=yourfile.las 
+converts file to v2 and saves into same folder as input file (with *.ucpc extension)
+
+    > LasConverter -input=yourfile.las -output=c:/data/myfolder/
+converts, and outputs into that folder (with same filename.ucpc extension)
+
+    > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
+converts, scales, and reads only first 10000 points (good for testing if scale is correct)
+
 ## PLY CONVERTER
 [PlyConverter](https://www.dropbox.com/s/ntuytt9o3y6as35/PlyConverter11.zip?dl=0): Converts PLY files (ascii/binary) into *.ucpc format (v2)
 
@@ -19,24 +34,6 @@ converts, scales, and reads only first 10000 points (good for testing if scale i
 converts, flips y & z values
 
     > plyconverter -input=yourfile.ply -flip=yz -offset=auto
-converts, flips y & z values, and autooffsets near 0,0,0 (same way like the binary converter does)
-
-## LAS/LAZ CONVERTER
-[LasConverter](https://www.dropbox.com/s/ezqoy257ksqws1a/LasConverter10.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2)
-
-    > LasConverter-input=yourfile.las 
-converts file to v2 and saves into same folder as input file (with *.ucpc extension)
-
-    > LasConverter-input=yourfile.las -output=c:/data/myfolder/
-converts, and outputs into that folder (with same filename.ucpc extension)
-
-    > LasConverter-input=yourfile.las -scale=0.1 -limit=10000
-converts, scales, and reads only first 10000 points (good for testing if scale is correct)
-
-    > LasConverter-input=yourfile.las -flip=yz
-converts, flips y & z values
-
-    > LasConverter-input=yourfile.las -flip=yz -offset=auto
 converts, flips y & z values, and autooffsets near 0,0,0 (same way like the binary converter does)
 
 
