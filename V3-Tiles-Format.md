@@ -28,3 +28,6 @@ PointCloudViewerTilesDX11:
 ### Converter Window
 ![image](https://user-images.githubusercontent.com/5438317/68548138-561e0b80-03f2-11ea-98a6-f44d22a31efa.png)
 
+### FAQ
+- Some tiles are missing?
+    - They are probably filtered out. In the converter, reduce your grid size or minimum point count.
