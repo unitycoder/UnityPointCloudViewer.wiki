@@ -30,4 +30,4 @@ PointCloudViewerTilesDX11:
 
 ### FAQ
 - Some tiles are missing?
-    - They are probably filtered out. In the converter, reduce your grid size or minimum point count.
+    - They are probably filtered out. In the converter, increase your grid size or reduce minimum point count.
