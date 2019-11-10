@@ -18,12 +18,13 @@
 - StartDist = Tiles that are below this distance, will be drawn with all the points
 - EndDist = Tiles that are outside this distance, will be culled (hidden)
 - Any tiles between those distance will be linearly optimized (so at halfway distance, it would display 50% of the points)
-- LOD Steps = how smoothly the point decrease will happen (100 is usually a good value)
-- ![image](https://user-images.githubusercontent.com/5438317/68071714-a8718380-fd85-11e9-8310-d4b8400f5d42.png)
 
 ### API
 PointCloudViewerTilesDX11:
-- GetBounds() : returns whole cloud bounds
+- public Bounds GetBounds() : returns whole cloud bounds
+- public Vector3 GetOffset() : returns offset used in converter (value before scaling)
+- public int GetTotalPointCount() : returns total pointcount for the whole cloud
 
 ### Converter Window
-![image](https://user-images.githubusercontent.com/5438317/68071112-ca680780-fd7f-11e9-851f-028714a9dde7.png)
+![image](https://user-images.githubusercontent.com/5438317/68548138-561e0b80-03f2-11ea-98a6-f44d22a31efa.png)
+
