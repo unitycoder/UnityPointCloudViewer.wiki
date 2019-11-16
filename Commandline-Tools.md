@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter](https://www.dropbox.com/s/8nkzbq5ap7nm27e/LasConverter11.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter](https://www.dropbox.com/s/9op95xhwqy73vqq/LasConverter12.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -14,6 +14,12 @@ converts, and outputs into that folder (with same filename.ucpc extension)
 
     > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
+
+### Release Notes LASConverter (v1.2)
+- Updated v3 root format
+- Fix flip order
+- Fix offset
+- Use relative paths in root index
 
 ### Release Notes LASConverter (v1.1)
 - Now compiled as a x64 application (to allow reading large clouds)
