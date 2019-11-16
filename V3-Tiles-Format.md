@@ -19,6 +19,11 @@
 - EndDist = Tiles that are outside this distance, will be culled (hidden)
 - Any tiles between those distance will be linearly optimized (so at halfway distance, it would display 50% of the points)
 
+### KNOWN ISSUES
+- Limitation: Editor converter doesnt support LAS format for v3 conversion (use commandline tool)
+- FrameRate: Loading the v3 cloud index happens in the main thread, causing some framerate issue while its parsed. (this is moved into separate thread in the next update)
+- Issue: While v3 cloud is loading, not all tiles appear after they have loaded, until whole cloud has finished loading, where culling information gets force refreshed. (This is due to culling information not updating unless the tile goes outside-and-back to view)
+
 ### API
 PointCloudViewerTilesDX11:
 - public Bounds GetBounds() : returns whole cloud bounds
