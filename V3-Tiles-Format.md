@@ -19,6 +19,9 @@
 - EndDist = Tiles that are outside this distance, will be culled (hidden)
 - Any tiles between those distance will be linearly optimized (so at halfway distance, it would display 50% of the points)
 
+### TIPS
+- Output your v3 tiles into separate folder under StreamingAssets/ with a DOT in the folder name, for example .tiles/ .anything/ (this will avoid Unity from importing those files, which can be slow with hundreds of files!)
+
 ### KNOWN ISSUES
 - Limitation: Editor converter doesnt support LAS format for v3 conversion (use commandline LAS/LAZ tool instead)
 - FrameRate: Loading the v3 cloud index happens in the main thread, causing some framerate issue while its parsed. (this is moved into separate thread in the next update)
