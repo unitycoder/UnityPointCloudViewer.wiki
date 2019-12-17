@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter](https://www.dropbox.com/s/9op95xhwqy73vqq/LasConverter12.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.2b](https://www.dropbox.com/s/3di7pdxdb9vytd2/LasConverter12b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
