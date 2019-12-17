@@ -15,6 +15,9 @@ converts, and outputs into that folder (with same filename.ucpc extension)
     > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
 
+### Notes
+- You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
+
 ### Release Notes LASConverter (v1.2)
 - Updated v3 root format
 - Fix flip order
