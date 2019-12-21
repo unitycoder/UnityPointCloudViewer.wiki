@@ -15,6 +15,11 @@ converts, and outputs into that folder (with same filename.ucpc extension)
     > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
 
+    > LasConverter.exe -version=3 -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
+converts into v3 format with gridsize 10 meters and autooffset
+
+
+
 ### Notes
 - You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
 
