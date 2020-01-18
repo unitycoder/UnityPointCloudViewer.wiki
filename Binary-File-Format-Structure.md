@@ -1,4 +1,4 @@
-## Default custom .bin data (not brekel format or CloudCompare .bin)
+## Default custom .bin data aka V1 (not brekel format or CloudCompare .bin)
 
 ### EXAMPLE ###
     01 B5 E5 26 00 01 30 4C
@@ -60,8 +60,6 @@
 (rest of the RGB values one by one)
 
 --------------------------------------
-
-
 ### BREKEL OUTPUT .BIN FORMAT ###
 
 ### HEADER ###
