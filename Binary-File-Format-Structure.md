@@ -60,6 +60,41 @@
 (rest of the RGB values one by one)
 
 --------------------------------------
+
+## Custom (v3) tiles .pcroot (and .pct, .rgb)
+
+.pcroot is ascii, |-character separated index file, containing list of point cloud tiles
+
+### HEADER ###
+`1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0`
+<br>
+1 = version<br>
+4 = grid size<br>
+2155617 = total point count<br>
+-28.617 = cloud boundsMinX<br>
+-0.514445 = cloud boundsMinY<br>
+-1.03455 = cloud boundsMinZ<br>
+29.9256 = cloud boundsMaxX<br>
+1.26955 = cloud boundsMaxY<br>
+86.51015 = cloud boundsMaxZ<br>
+0.680891 = auto-offset X<br>
+90.6809 = auto-offset Y<br>
+0 = auto-offset Z<br>
+<br>
+### DATA ###
+`sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845`
+<br>
+sample3201.pct = filename<br>
+13376 = tile point count<br>
+-3.999089 = tile boundsMinX<br>
+0.3418615 = tile boundsMinY<br>
+4.25345 = tile boundsMinZ<br>
+3.999676 = tile boundsMaxX<br>
+0.78206 = tile boundsMaxY<br>
+7.97845 ) tile boundsMaxZ<br>
+<br>
+
+--------------------------------------
 ### BREKEL OUTPUT .BIN FORMAT ###
 
 ### HEADER ###
