@@ -63,7 +63,7 @@
 
 ## Custom (v3) tiles .pcroot (and .pct, .rgb)
 
-.pcroot is ascii, |-character separated index file, containing list of point cloud tiles
+**.pcroot** is ascii, |-character separated index file, containing list of point cloud tiles
 
 ### HEADER ###
 `1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0`
