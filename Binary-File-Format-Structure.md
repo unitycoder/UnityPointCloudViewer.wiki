@@ -91,7 +91,7 @@ sample3201.pct = filename<br>
 4.25345 = tile boundsMinZ<br>
 3.999676 = tile boundsMaxX<br>
 0.78206 = tile boundsMaxY<br>
-7.97845 ) tile boundsMaxZ<br>
+7.97845 = tile boundsMaxZ<br>
 <br>
 
 --------------------------------------
