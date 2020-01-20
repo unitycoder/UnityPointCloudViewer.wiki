@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.2b](https://www.dropbox.com/s/3di7pdxdb9vytd2/LasConverter12b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.3d](https://www.dropbox.com/s/1hvuftq1ctrp7kf/LasConverter13d.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -22,6 +22,11 @@ converts into v3 format with gridsize 10 meters and autooffset
 
 ### Notes
 - You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
+
+### Release Notes LASConverter (v1.3)
+- Fixed windows region issue with decimal separator becoming comma instead of dot
+- Uses probably around 5x less memory (can process larger files now)
+- Fix header bounds value
 
 ### Release Notes LASConverter (v1.2)
 - Updated v3 root format
