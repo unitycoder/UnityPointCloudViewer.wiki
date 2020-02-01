@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.3d](https://www.dropbox.com/s/1hvuftq1ctrp7kf/LasConverter13d.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.4](https://www.dropbox.com/s/8l77me1n0seutzv/LasConverter14.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -16,32 +16,39 @@ converts, and outputs into that folder (with same filename.ucpc extension)
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
 
     > LasConverter.exe -version=3 -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
-converts into v3 format with gridsize 10 meters and autooffset
-
+converts into v3 format with gridsize 10 meters and autooffset enabled
 
 
 ### Notes
 - You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
 
+### Release Notes LASConverter (v1.4)
+- Add Color Packing option for V3 clouds (-pack=true)
+- Allow converting even bigger clouds
+- https://www.dropbox.com/s/8l77me1n0seutzv/LasConverter14.zip?dl=0
+
 ### Release Notes LASConverter (v1.3)
 - Fixed windows region issue with decimal separator becoming comma instead of dot
 - Uses probably around 5x less memory (can process larger files now)
 - Fix header bounds value
+- https://www.dropbox.com/s/1hvuftq1ctrp7kf/LasConverter13d.zip?dl=0
 
 ### Release Notes LASConverter (v1.2)
 - Updated v3 root format
 - Fix flip order
 - Fix offset
 - Use relative paths in root index
+- https://www.dropbox.com/s/3di7pdxdb9vytd2/LasConverter12b.zip?dl=0
 
 ### Release Notes LASConverter (v1.1)
 - Now compiled as a x64 application (to allow reading large clouds)
 - Now supports exporting into v3 format
 - Added randomize option to allow dynamic resolution to be used in viewer
+- https://www.dropbox.com/s/8nkzbq5ap7nm27e/LasConverter11.zip?dl=0
 
 ----------------------------
 
-## PLY CONVERTER
+## PLY CONVERTER (Not Updated Recently)
 [PlyConverter](https://www.dropbox.com/s/ntuytt9o3y6as35/PlyConverter11.zip?dl=0): Converts PLY files (ascii/binary) into *.ucpc format (v2)
 
 *Note: currently ply reader fails with files that dont have property list defined in header
