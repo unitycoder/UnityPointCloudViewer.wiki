@@ -24,8 +24,8 @@ converts into v3 format with gridsize 10 meters and autooffset enabled
 
 ### Release Notes LASConverter (v1.4b)
 - Add Color Packing option for V3 clouds (-pack=true)
+- Add Packing Adjustment Variable: Use in case your packed cloud has big tile sizes and has color issues, then try smaller values than the default 64 (-packmagic=64)
 - Allow converting even bigger clouds
-- Note: Don't use the -packmagic value yet (its not passed into shader yet)
 - https://www.dropbox.com/s/d4cimpnzn53ec8w/LasConverter14b.zip?dl=0
 
 ### Release Notes LASConverter (v1.3)
