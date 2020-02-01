@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.4b](https://www.dropbox.com/s/d4cimpnzn53ec8w/LasConverter14b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.4c](https://www.dropbox.com/s/75ghdx1ppvi4jtt/LasConverter14c.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -25,7 +25,7 @@ converts into v3 format with gridsize 10 meters and autooffset enabled
 ### Release Notes LASConverter (v1.4b)
 - Add Color Packing option for V3 clouds (-pack=true)
 - Allow converting even bigger clouds
-- Note: Don't use the -packMagic value yet (its not passed into shader yet)
+- Note: Don't use the -packmagic value yet (its not passed into shader yet)
 - https://www.dropbox.com/s/d4cimpnzn53ec8w/LasConverter14b.zip?dl=0
 
 ### Release Notes LASConverter (v1.3)
