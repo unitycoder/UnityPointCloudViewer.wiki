@@ -66,7 +66,7 @@
 **.pcroot** is ascii, |-character separated index file, containing list of point cloud tiles
 
 ### HEADER ###
-`1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0`
+`1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0|2`
 <br>
 1 = version<br>
 4 = grid size<br>
@@ -80,6 +80,7 @@
 0.680891 = auto-offset X<br>
 90.6809 = auto-offset Y<br>
 0 = auto-offset Z<br>
+2 = packMagic value (optional)<br>
 <br>
 ### DATA ###
 `sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845`
