@@ -1,5 +1,10 @@
 # Troubleshooting
 
+### Error message when importing plugin to project
+"Assets\PointCloudTools\PointCloudViewerDX11\Scripts\PointCloudViewerTilesDX11.cs(1025,28): error CS0227: Unsafe code may only appear if compiling with /unsafe. Enable "Allow 'unsafe' code" in Player Settings to fix this error."
+
+Need to enable [x] Allow 'unsafe' Code in Project/Player settings
+
 ### Error message when loading .bin file
 <pre>filename.bin cannot be opened with ReadAllBytes(), it might be too large >2gb UnityEngine.Debug:LogError(Object)</pre>
 
