@@ -11,3 +11,5 @@
 - .laz : https://environment.data.gov.uk/DefraDataDownload/?Mode=survey
 - ??? : https://github.com/faridcher/faridcher.github.io/blob/master/uploads/SE/LiDar%20Sources.csv
 - (many) : https://github.com/Yochengliu/awesome-point-cloud-analysis#---datasets
+- laz : https://www.lidarusa.com/sample-data.html
+- laz : https://www.limon.eu/support/sample-data
