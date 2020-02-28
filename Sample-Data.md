@@ -13,3 +13,4 @@
 - (many) : https://github.com/Yochengliu/awesome-point-cloud-analysis#---datasets
 - laz : https://www.lidarusa.com/sample-data.html
 - laz : https://www.limon.eu/support/sample-data
+- laz/las : http://opentopo.sdsc.edu/datasets.jsp
