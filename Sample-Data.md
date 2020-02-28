@@ -15,3 +15,5 @@
 - laz : https://www.limon.eu/support/sample-data
 - laz/las : http://opentopo.sdsc.edu/datasets.jsp
 - many: http://www.pcl-users.org/Clouds-of-points-where-I-can-find-td4025095.html
+- ??? : https://gis.dogami.oregon.gov/maps/lidarviewer/
+- laz : https://tiedostopalvelu.maanmittauslaitos.fi/tp/kartta?lang=en
