@@ -14,3 +14,4 @@
 - laz : https://www.lidarusa.com/sample-data.html
 - laz : https://www.limon.eu/support/sample-data
 - laz/las : http://opentopo.sdsc.edu/datasets.jsp
+- many: http://www.pcl-users.org/Clouds-of-points-where-I-can-find-td4025095.html
