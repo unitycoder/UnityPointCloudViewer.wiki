@@ -20,7 +20,7 @@
 - Set output folder (Usually StreamingAssets/) and filename (for example "test.ucpc"), wait for conversion..done
 - Now open example scene "PointCloudTools/Demos/PointCloudViewer/Scenes/PointCloud-BinaryLoaderV2.scene"
 - Select "@BinaryViewer" gameobject from scene Hierarchy window
-- Inspector: Set your output folder path and filename into BinarySourceFile field:
+- Inspector: Type your converted filename into BinarySourceFile field (if its inside StreamingAssets/ you dont need to enter full path like c:\projects\stuff\viewer\assets\StreamingAssets\myfile.ucpc, instead just put "myfile.ucpc" and the plugin will check if that file exists inside StreamingAssets/ folder)
 - ![image](https://user-images.githubusercontent.com/5438317/77540222-5f90a780-6eab-11ea-9d45-c935e45cef4d.png)
 - Use the default "PointCloudColorSizeDX11v2.mat" material if you have RGB data, or "PointCloudColorsTintDX11" if you don't have RGB data
 - Hit Play to run the scene, cloud should appear in the view (use WASD keys+Mouse to fly)
