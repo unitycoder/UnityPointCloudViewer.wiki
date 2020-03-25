@@ -24,7 +24,7 @@
 - ![image](https://user-images.githubusercontent.com/5438317/77540222-5f90a780-6eab-11ea-9d45-c935e45cef4d.png)
 - Use the default "PointCloudColorSizeDX11v2.mat" material if you have RGB data, or "PointCloudColorsTintDX11" if you don't have RGB data
 - Hit Play to run the scene, cloud should appear in the view (use WASD keys+Mouse to fly)
-
+- You can now delete the original cloud file and IMPORT folder if you no longer want to convert them again
 
 ### Convert your PointCloud into Unity Mesh assets ###
 - Window/PointCloudTools/Convert PointCloud to Unity Meshes
