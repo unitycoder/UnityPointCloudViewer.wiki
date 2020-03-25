@@ -8,7 +8,9 @@
 - Example: Import folder in Assets folder, with point cloud file dropped in (viewer in Explorer)
 - ![image](https://user-images.githubusercontent.com/5438317/77539605-594dfb80-6eaa-11ea-86a4-1cab638fe048.png)
 - *I'd recommend using some special folder, that is ignored from version control systems (like git), so that you huge point cloud files are not committed there
+
 ### Converting Point Cloud (for viewing in Unity)
+- Import this plugin into your Project (from Asset Store window, or from Package Manager in more recent unity versions)
 - Window/PointCloudTools/Convert PointCloud to Binary (DX11)
 - Drag&Drop your point cloud file from Project window (for example that Import/ folder) into the "Point Cloud source file" field
 - Example: Drag & Dropping file from Project into converter window
