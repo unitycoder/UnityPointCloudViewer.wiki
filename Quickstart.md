@@ -1,7 +1,7 @@
 # Steps
 ### Import (raw) point cloud files into Unity Project
 - Open Unity Project
-- Create folder IMPORT/ *or can be named anything else also
+- In Project Window, create new folder like IMPORT/ *or can be named anything else also
 - Using Windows Explorer, Drag & Drop your point cloud files into this folder (inside unity, or outside unity)
 - Example: Import folder in Projects window, with point cloud file dropped in (In Unity)
 - ![image](https://user-images.githubusercontent.com/5438317/77539520-30c60180-6eaa-11ea-9c2a-4ca99dba5ba7.png)
