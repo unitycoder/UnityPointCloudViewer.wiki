@@ -93,9 +93,9 @@ sample3201.pct = filename<br>
 3.999676 = tile boundsMaxX<br>
 0.78206 = tile boundsMaxY<br>
 7.97845 = tile boundsMaxZ<br>
-1 = tile cell x index<br>
-2 = tile cell y index<br>
-3 = tile cell z index<br>
+1 = tile cell x index (only for packed colors, otherwise 0)<br>
+2 = tile cell y index (only for packed colors, otherwise 0)<br>
+3 = tile cell z index (only for packed colors, otherwise 0)<br>
 <br>
 
 --------------------------------------
