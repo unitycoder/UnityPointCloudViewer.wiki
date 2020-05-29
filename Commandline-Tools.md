@@ -23,6 +23,7 @@ converts into v3 format with gridsize 15meters, autooffset, axis flip, keep only
 
 
 ### Notes
+- Usage, run this application from Command Prompt window (not by directly double clicking .exe)
 - You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
 
 ### Release Notes LASConverter (v1.5c)
