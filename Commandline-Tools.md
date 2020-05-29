@@ -30,6 +30,9 @@ converts into v3 format with gridsize 15meters, autooffset, axis flip, keep only
 - Add batch processing (set folder as -input:yourfolder, all .las/.laz files will be processed into one v3 output)
 - Add -maxfiles=N option, for batch processing, process only this many files from all (good for testing)
 - V2 format now supports -skip and -keep parameters
+- Now uses Laz/las file bounds (instead of calculating bounds from points)
+- Tile filenames now contain batch file index and XYZ cell indexes (to make them unique across batch files)
+- Add laz/las corrupt file error skipping
 https://www.dropbox.com/s/3v9wvin9biuxasx/LasConverter17.zip?dl=0
 
 ### Release Notes LASConverter (v1.5c)
