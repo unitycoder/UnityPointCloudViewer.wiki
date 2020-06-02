@@ -1,7 +1,7 @@
 ### Commandline Tools
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.7](https://www.dropbox.com/s/3v9wvin9biuxasx/LasConverter17.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.7b](https://www.dropbox.com/s/67sqwjyipc376am/LasConverter17b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -33,7 +33,8 @@ converts into v3 format with gridsize 15meters, autooffset, axis flip, keep only
 - Now uses Laz/las file bounds (instead of calculating bounds from points)
 - Tile filenames now contain batch file index and XYZ cell indexes (to make them unique across batch files)
 - Add laz/las corrupt file error skipping
-https://www.dropbox.com/s/3v9wvin9biuxasx/LasConverter17.zip?dl=0
+- v1.7 https://www.dropbox.com/s/3v9wvin9biuxasx/LasConverter17.zip?dl=0
+- v1.7b https://www.dropbox.com/s/67sqwjyipc376am/LasConverter17b.zip?dl=0
 
 ### Release Notes LASConverter (v1.5c)
 - Add -keep=x option, keeps only every x point
