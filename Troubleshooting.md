@@ -1,5 +1,10 @@
 # Troubleshooting
 
+### Error message when converting LAS file
+`"LAS Import might fail - only pointDataRecordFormat #2 & #3 are supported (Your file is 0)"`
+Its unknown las format, you need to open it in CloudCompare (or other external tools),
+then save as LAS 1.3/1.4 format.
+
 ### Error message when importing plugin to project
 `"Assets\PointCloudTools\PointCloudViewerDX11\Scripts\PointCloudViewerTilesDX11.cs(1025,28): error CS0227: Unsafe code may only appear if compiling with /unsafe. Enable "Allow 'unsafe' code" in Player Settings to fix this error."`
 
