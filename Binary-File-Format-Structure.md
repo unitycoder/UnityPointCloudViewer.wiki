@@ -80,7 +80,7 @@
 0.680891 = auto-offset X<br>
 90.6809 = auto-offset Y<br>
 0 = auto-offset Z<br>
-2 = packMagic value (optional)<br>
+2 = packMagic value (optional, comes from commandline tools if use packMagic value. Its used for adjusting float packing to avoid errors in large area tiles)<br>
 <br>
 ### DATA ###
 `sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845|1|2|3`
