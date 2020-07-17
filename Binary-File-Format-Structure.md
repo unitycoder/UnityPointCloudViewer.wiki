@@ -68,7 +68,7 @@
 ### HEADER ###
 `1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0|2`
 <br>
-1 = version<br> (1 = original, 2 = packed v3 format)
+1 = version (1 = original, 2 = packed v3 format)<br>
 4 = grid size<br>
 2155617 = total point count<br>
 -28.617 = cloud boundsMinX<br>
