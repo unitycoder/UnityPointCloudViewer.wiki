@@ -14,4 +14,4 @@
 
 ### LAZ (into v2 or v3 binary formats, outside Unity editor)
 - Use commandline converter https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools
-- Or convert LAZ to LAS first with laz2txt https://rapidlasso.com/LAStools/
+- Or convert LAZ to LAS first with laz2txt https://rapidlasso.com/LAStools/ and then convert to V1 inside unity editor
