@@ -1,6 +1,6 @@
 (TODO add rest off the formats)
 
-### LAS (into V1 binary .bin format)
+### LAS (into V1 binary .bin format inside Unity Editor)
 - Copy your LAS file into Unity project, for example POINTCLOUDS/ folder
 - Open converter window from Unity menu: Window/PointCloudTools/PointCloud to binary (DX11)
 - Drag your LAS file into the PointCloud source file field
@@ -12,6 +12,6 @@
 - Or, you can use commandline converter to convert into V2 and V3 formats https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools
 
 
-### LAZ
+### LAZ (into v2 or v3 binary formats, outside Unity editor)
 - Use commandline converter https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools
 - Or convert LAZ to LAS first with laz2txt https://rapidlasso.com/LAStools/
