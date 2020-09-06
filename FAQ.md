@@ -27,5 +27,5 @@
 
 ### Does this work on WebGL player?
 - DX11 version wont work
-- Point Mesh version seems to have some issues?
+- Point Mesh version works, use android point shader
 
