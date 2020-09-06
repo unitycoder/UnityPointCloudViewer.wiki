@@ -24,8 +24,14 @@
 
 ### Does this work on MAC?
 - DX11 version doesn't, but the Mesh version works
+- Mac Metal shader as DX11 alternative is included since v2.40
 
 ### Does this work on WebGL player?
 - DX11 version wont work
 - Point Mesh version works, use android point shader
 
+### Does this Support URP (Universal Render Pipeline)
+- Partially yes, command buffer rendering doesnt work yet and some shaders (that use lights/shadows, wont work)
+
+### Does this Support HDRP (High Definition Render Pipeline)
+- Not tested, but should work the same way as URP, since URP/HDRP now support OnRenderObject()
