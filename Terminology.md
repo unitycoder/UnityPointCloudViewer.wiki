@@ -10,9 +10,12 @@ Third version of the viewer format (custom binary tiled format), used with Point
 
 ## Terms
 ### Tile
-In v3 viewer, the point cloud is split into 3d tiles, which allows individual tiles to be hidden when they are too far, or out of view
+In v3 viewer, the point cloud is split into 3D tiles (3D grid), which allows individual tiles to be hidden when they are too far, or out of view
 
 ### Cell
+see Tile
+
+### Grid cell
 see Tile
 
 ## Converters
