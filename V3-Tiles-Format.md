@@ -40,3 +40,5 @@ PointCloudViewerTilesDX11:
 ### FAQ
 - Some tiles are missing?
     - They are probably filtered out. In the converter, increase your grid size or reduce minimum point count.
+- Warning message: "loading more than 2GBs is unsupported"
+    - Single grid cell cannot have that many points, you should reduce grid size
