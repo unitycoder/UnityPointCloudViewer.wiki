@@ -53,11 +53,11 @@
 - float x
 - float y
 - float z
-(rest of the XYZ values one by one)
+- ... (rest of the XYZ values one by one)
 - float R (optional)
 - float G (optional)
 - float B (optional)
-(rest of the RGB values one by one)
+- ... (rest of the RGB values one by one)
 
 --------------------------------------
 
@@ -102,15 +102,13 @@ sample3201.pct = filename<br>
 - float x
 - float y
 - float z
-(rest of the XYZ values one by one)
-<br>
+- ... (rest of the XYZ values one by one)
 
 ### .PCT.RGB (Point Cloud Tile Color Data) ###
 - float r
 - float g
 - float b
-(rest of the RGB values one by one)
-<br>
+- ... (rest of the RGB values one by one)
 
 --------------------------------------
 ### BREKEL OUTPUT .BIN FORMAT ###
