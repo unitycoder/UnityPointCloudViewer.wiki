@@ -98,6 +98,20 @@ sample3201.pct = filename<br>
 3 = tile cell z index (only for packed colors, otherwise 0)<br>
 <br>
 
+### .PCT (Point Cloud Tile) ###
+- float x
+- float y
+- float z
+(rest of the XYZ values one by one)
+<br>
+
+### .PCT.RGB (Point Cloud Tile Color Data) ###
+- float r
+- float g
+- float b
+(rest of the RGB values one by one)
+<br>
+
 --------------------------------------
 ### BREKEL OUTPUT .BIN FORMAT ###
 
