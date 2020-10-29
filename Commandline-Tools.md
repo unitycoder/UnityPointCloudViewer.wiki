@@ -1,5 +1,8 @@
 ### Commandline Tools
 
+### Note
+New opensource converter is being worked on here https://github.com/unitycoder/PointCloudConverter
+
 ## LAS/LAZ CONVERTER (Recommended)
 [LasConverter 1.7b](https://www.dropbox.com/s/67sqwjyipc376am/LasConverter17b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
