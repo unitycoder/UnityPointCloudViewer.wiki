@@ -12,7 +12,7 @@ Used inside Unity Editor, from menu _Window/PointCloudTools/ConvertPointCloudToB
 |LAS (Binary)|v1.2 to 1.4|LAS|pointDataRecordFormats:2&3||[Link](https://en.wikipedia.org/wiki/LAS_file_format)|
 
 ### Mesh Converter
-Used inside Unity Editor, from menu _Window/PointCloudTools/PointCloudToUnityMeshes_
+Used inside Unity Editor to create point meshes (no mesh reconstruction) from menu _Window/PointCloudTools/PointCloudToUnityMeshes_
 |Format|Version(s)|Extension(s)|Notes|Sample|Link|
 |---|---|---|---|---|---|
 |XYZ (Ascii)|-|XYZ|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
