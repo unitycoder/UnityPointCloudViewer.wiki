@@ -8,7 +8,7 @@ Used inside Unity Editor, from menu _Window/PointCloudTools/ConvertPointCloudToB
 |ASC (Ascii)|-|ASC|From Catia, space separated values, similar to PTS||[Link](http://paulbourke.net/dataformats/pts/)|
 |PLY (Ascii)|-|PLY|Has many variations||[Link](http://paulbourke.net/dataformats/ply/)|
 |PTS (Ascii)|-|PTS|space separated values||[Link](http://paulbourke.net/dataformats/pts/)|
-|PCD (Ascii)|-|PTS|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
+|PCD (Ascii)|-|PCD|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
 |LAS (Binary)|v1.2 to 1.4|LAS|pointDataRecordFormats:2&3||[Link](https://en.wikipedia.org/wiki/LAS_file_format)|
 
 ### Mesh Converter
@@ -21,7 +21,7 @@ Used inside Unity Editor, from menu _Window/PointCloudTools/PointCloudToUnityMes
 |ASC (Ascii)|-|ASC|From Catia, space separated values, similar to PTS||[Link](http://paulbourke.net/dataformats/pts/)|
 |PLY (Ascii)|-|PLY|Has many variations||[Link](http://paulbourke.net/dataformats/ply/)|
 |PTS (Ascii)|-|PTS|space separated values||[Link](http://paulbourke.net/dataformats/pts/)|
-|PCD (Ascii)|-|PTS|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
+|PCD (Ascii)|-|PCD|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
 |LAS (Binary)|v1.2 to 1.4|LAS|pointDataRecordFormats:2&3||[Link](https://en.wikipedia.org/wiki/LAS_file_format)|
 
 ### Runtime Importer
@@ -34,4 +34,4 @@ For importing raw point clouds at runtime (note: Parsing is slower than converti
 |ASC (Ascii)|-|ASC|From Catia, space separated values, similar to PTS||[Link](http://paulbourke.net/dataformats/pts/)|
 |PLY (Ascii)|-|PLY|Has many variations||[Link](http://paulbourke.net/dataformats/ply/)|
 |PTS (Ascii)|-|PTS|space separated values||[Link](http://paulbourke.net/dataformats/pts/)|
-|PCD (Ascii)|-|PTS|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
+|PCD (Ascii)|-|PCD|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
