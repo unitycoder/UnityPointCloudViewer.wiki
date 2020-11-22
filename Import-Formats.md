@@ -1,6 +1,6 @@
 ### DX11 Converter
 -  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY, pointDataRecordFormat: 2 & 3, v1.2-1.4), PTS, PCD (ASCII)
-- *Raw point cloud is converted to custom binary first then can use viewer script to load it faster
+- *Raw point cloud is converted into custom binary, then can use viewer script to load it faster
 
 ### Mesh Converter
 -  XYZ, XYZRGB, CGO, ASC, CATIA ASC, PLY (ASCII), LAS (BINARY, pointDataRecordFormat: 2 & 3, v1.2-1.4), PTS, PCD (ASCII)
@@ -12,9 +12,14 @@
 
 ## (WIP New Converter Supported Formats Table)
 ### Binary DX11 Converter (Window/PointCloudTools/ConvertPointCloudToBinary(DX11))
-|Format|Version(s)|Extension(s)|Info|
-|---|---|---|---|
-|XYZ(Ascii)|-|XYZ|[Link](https://en.wikipedia.org/wiki/XYZ_file_format)|
-|   |   |   ||
-
+|Format|Version(s)|Extension(s)|Notes|Sample|Link|
+|---|---|---|---|---|---|
+|XYZ (Ascii)|-|XYZ|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
+|XYZRGB (Ascii)|-|XYZRGB|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
+|CGO (Ascii)|-|CGO|From Catia, space separated values, similar to PTS||[Link](http://paulbourke.net/dataformats/pts/)|
+|ASC (Ascii)|-|ASC|From Catia, space separated values, similar to PTS||[Link](http://paulbourke.net/dataformats/pts/)|
+|PLY (Ascii)|-|PLY|Has many variations||[Link](http://paulbourke.net/dataformats/ply/)|
+|PTS (Ascii)|-|PTS|space separated values||[Link](http://paulbourke.net/dataformats/pts/)|
+|PCD (Ascii)|-|PTS|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
+|LAS (Binary)|v1.2 to 1.4|LAS|pointDataRecordFormats:2&3||[Link](https://en.wikipedia.org/wiki/LAS_file_format)|
 
