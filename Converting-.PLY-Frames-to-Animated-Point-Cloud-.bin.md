@@ -5,8 +5,6 @@ https://www.dropbox.com/s/hg3bye9qjodgap3/uPointCloudTools14.zip?dl=0
 
 ![image](https://user-images.githubusercontent.com/5438317/37092271-2a39430c-2246-11e8-836c-82c751b84b8a.png)
 
-*note: in the current asset store version, 2gb is the maximum .bin file size that the viewer can load. (will be fixed in next update)
-
 ### Viewing generated .bin file
 
 - Copy your.bin file to unity project, for example Assets/StreamingAssets/your.bin
