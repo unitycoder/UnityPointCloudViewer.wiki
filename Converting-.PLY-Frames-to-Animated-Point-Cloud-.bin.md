@@ -14,3 +14,5 @@ https://www.dropbox.com/s/hg3bye9qjodgap3/uPointCloudTools14.zip?dl=0
     - Toggle [x] Is Animated, to play animated cloud
     - Check that you have some proper DX11 material attached to @BinaryViewer, CloudMaterial-field (for example "PointCloudColorSizeDX11v2.mat")
 - Hit play to test
+
+*Viewer version v2.50 and later, you can try disabling [ ] padding here, and enabling [x] Limited Memory. (to have smaller output file)
