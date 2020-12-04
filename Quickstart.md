@@ -11,6 +11,7 @@ _- Tips: I'd recommend using some special folder naming, that is ignored from GI
 
 ### Converting Point Cloud (for viewing inside Unity)
 - Import PointcloudViewer plugin into your Project (from Asset Store window, or from Package Manager in the more recent Unity versions)
+- From v2.50 forward, you need to enable "[x] Allow Unsafe", from Player Settings (Edit/Project settings/Player..)
 - select Window/PointCloudTools/Convert PointCloud to Binary (DX11)
 - Drag&Drop your point cloud file from Project window (for example that IMPORT/ folder) into the "Point Cloud source file" field
 - Example: Drag & Dropping file from Project into converter window
