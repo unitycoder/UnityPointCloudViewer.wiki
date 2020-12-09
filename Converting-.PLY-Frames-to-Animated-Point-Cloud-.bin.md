@@ -5,6 +5,11 @@ https://www.dropbox.com/s/hg3bye9qjodgap3/uPointCloudTools14.zip?dl=0
 
 ![image](https://user-images.githubusercontent.com/5438317/37092271-2a39430c-2246-11e8-836c-82c751b84b8a.png)
 
+### Supported Formats
+- PLY (ASCII)
+- PCAP (only for velodyne old VLP-32C format, not the latest one)
+
+
 ### Viewing generated .bin file
 
 - Copy your.bin file to unity project, for example Assets/StreamingAssets/your.bin
