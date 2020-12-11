@@ -2,7 +2,7 @@
 - [.bin (V1)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#default-custom-bin-data-aka-v1-not-brekel-format-or-cloudcompare-bin)
 - [.ucpc (V2)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#custom-v2-ucpc-binary-format)
 - [.pcroot (V3)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#custom-v3-tiles-pcroot-and-pct-rgb)
-- [Brekel Export: .bin (V1)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#brekel-output-bin-format)
+- [Brekel Export: .bin (2)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#brekel-output-bin-format)
 
 ## Default custom .bin data aka V1 (not brekel format or CloudCompare .bin)
 
@@ -117,7 +117,7 @@ sample3201.pct = filename<br>
 - ... (rest of the RGB values one by one)
 
 --------------------------------------
-### BREKEL OUTPUT .BIN FORMAT (V1) ###
+### BREKEL OUTPUT .BIN FORMAT (2) ###
 
 ### HEADER ###
 - byte version (2 for brekel data)
