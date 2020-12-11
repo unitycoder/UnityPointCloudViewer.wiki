@@ -2,7 +2,7 @@
 - [.bin (V1)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#default-custom-bin-data-aka-v1-not-brekel-format-or-cloudcompare-bin)
 - [.ucpc (V2)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#custom-v2-ucpc-binary-format)
 - [.pcroot (V3)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#custom-v3-tiles-pcroot-and-pct-rgb)
-- [Animated Brekel Export: .bin (2)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#brekel-output-bin-format)
+- [Animated Brekel Export: .bin (2)](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#animated-brekel-output-bin-format-2)
 
 ## Default custom .bin data aka V1 (not brekel format or CloudCompare .bin)
 
