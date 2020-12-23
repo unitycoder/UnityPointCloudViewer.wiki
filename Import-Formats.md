@@ -1,6 +1,6 @@
 ### Binary DX11 Converter
 Used inside Unity Editor, from menu _Window/PointCloudTools/ConvertPointCloudToBinary(DX11)_
-|Format|Version(s)|Extension(s)|Notes|Sample|Link|
+|Format|Version(s)|Extension(s)|Notes|Sample|Specs|
 |---|---|---|---|---|---|
 |XYZ (Ascii)|-|XYZ|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
 |XYZRGB (Ascii)|-|XYZRGB|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
@@ -13,7 +13,7 @@ Used inside Unity Editor, from menu _Window/PointCloudTools/ConvertPointCloudToB
 
 ### Mesh Converter
 Used inside Unity Editor to create point meshes (no mesh reconstruction) from menu _Window/PointCloudTools/PointCloudToUnityMeshes_
-|Format|Version(s)|Extension(s)|Notes|Sample|Link|
+|Format|Version(s)|Extension(s)|Notes|Sample|Specs|
 |---|---|---|---|---|---|
 |XYZ (Ascii)|-|XYZ|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
 |XYZRGB (Ascii)|-|XYZRGB|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
@@ -26,7 +26,7 @@ Used inside Unity Editor to create point meshes (no mesh reconstruction) from me
 
 ### Runtime Importer
 For importing raw point clouds at runtime (note: Parsing is slower than converting them inside editor first)
-|Format|Version(s)|Extension(s)|Notes|Sample|Link|
+|Format|Version(s)|Extension(s)|Notes|Sample|Specs|
 |---|---|---|---|---|---|
 |XYZ (Ascii)|-|XYZ|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
 |XYZRGB (Ascii)|-|XYZRGB|space separated values||[Link](https://abaqus-docs.mit.edu/2017/English/SIMACAECAERefMap/simacae-c-fldusingmappointxyz.htm)|
