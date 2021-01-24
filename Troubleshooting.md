@@ -1,5 +1,8 @@
 # Troubleshooting
 
+### Large las file gets splitted into different axis groupings
+Delete scalars in CloudCompare ([forum post](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-13#post-6759106))
+
 ### Error message when converting LAS file
 `"LAS Import might fail - only pointDataRecordFormat #2 & #3 are supported (Your file is 0)"`
 Its unknown las format, you need to open it in CloudCompare (or other external tools),
