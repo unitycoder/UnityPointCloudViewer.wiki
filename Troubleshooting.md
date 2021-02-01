@@ -1,8 +1,8 @@
 # Troubleshooting
 
 ### Android pointsize doesnt work?
-Adjusting android material(shader) pointsize is not visible in the editor, only in builds.
-If start unity with commandline params: -force-glgore or -force-gles, then it might work in editor too.
+Adjusting android material(shader) pointsize is not visible in the editor, only in builds.<br>
+If start unity with commandline params: -force-glgore or -force-gles, then it might work in editor too.<br>
 https://docs.unity3d.com/Manual/CommandLineArguments.html
 
 ### Large las file gets splitted into different axis groupings
