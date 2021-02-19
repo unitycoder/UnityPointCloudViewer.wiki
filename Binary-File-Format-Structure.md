@@ -147,7 +147,7 @@ sample3201.pct = filename<br>
 - int32[] pointsPerFrame (array of how many points for each frame)
 
 ### DATA ###
-(frame n)
+- _(frame n)_
 - float x
 - float y
 - float z
@@ -156,7 +156,7 @@ sample3201.pct = filename<br>
 - float G (optional)
 - float B (optional)
 - (repeat for all colors for this frame)
-(frame n+1)
+- _(frame n+1)_
 - float x
 - float y
 - float z
@@ -165,7 +165,7 @@ sample3201.pct = filename<br>
 - float G (optional)
 - float B (optional)
 - (repeat for all colors for this frame)
-(repeat all frames)
+- _(repeat all frames)_
 
 -------------------
 
