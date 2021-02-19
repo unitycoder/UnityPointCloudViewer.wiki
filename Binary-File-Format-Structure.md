@@ -137,6 +137,37 @@ sample3201.pct = filename<br>
 - (repeat for all points for each frame)
 
 -------------------
+### ANIMATED BREKEL OUTPUT .BIN FORMAT (3) ###
+
+### HEADER ###
+- byte version (3 for new brekel data)
+- int32 numberOfFrames (how many frames of data)
+- int32 frameRate (not used)
+- bool containsRGB (true or false, if RGB data is included)
+- int32[] pointsPerFrame (array of how many points for each frame)
+
+### DATA ###
+(frame n)
+- float x
+- float y
+- float z
+- (repeat for all points for this frame)
+- float R (optional)
+- float G (optional)
+- float B (optional)
+- (repeat for all colors for this frame)
+(frame n+1)
+- float x
+- float y
+- float z
+- (repeat for all points for this frame)
+- float R (optional)
+- float G (optional)
+- float B (optional)
+- (repeat for all colors for this frame)
+(repeat all frames)
+
+-------------------
 
 ### TOOLS ###
 - Free Hex Editor/Viewer : https://mh-nexus.de/en/hxd/
