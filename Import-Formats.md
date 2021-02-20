@@ -35,3 +35,10 @@ For importing raw point clouds at runtime (note: Parsing is slower than converti
 |PLY (Ascii)|-|PLY|Has many variations||[Link](http://paulbourke.net/dataformats/ply/)|
 |PTS (Ascii)|-|PTS|space separated values||[Link](http://paulbourke.net/dataformats/pts/)|
 |PCD (Ascii)|-|PCD|space separated values||[Link](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)|
+
+### Standalone Converter
+External tool ([download page](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools)) ([sources](https://github.com/unitycoder/PointCloudConverter))<br>
+Outputs .UCPC (V2) and .PCROOT (V3) formats for the PointCloudViewer
+|Format|Version(s)|Extension(s)|Notes|Sample|Specs|
+|---|---|---|---|---|---|
+|LAS/LAZ (Binary)|?|LAS/LAZ|||[Link](https://en.wikipedia.org/wiki/LAS_file_format)|
