@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+(See also Troubleshooting : https://github.com/unitycoder/UnityPointCloudViewer/wiki/Troubleshooting )
+
 ### Does this work with VR and Mobile VR devices?
 - Yes.
 - For mobile vr devices, you can use point mesh converter (not the DX11 viewer)
