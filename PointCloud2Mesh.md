@@ -1,5 +1,9 @@
 # PointCloud2Mesh
 
+Converts point cloud into Unity mesh gameobjects (using point rendering).
+These meshes can be used in mobile devices, webgl (also Oculus Quest).
+*but you cannot have many millions of points visible, its too slow. (so need to adjust view distance, and use split 2 grid)
+
 ## Settings
 ![PointCloud2Mesh](https://cloud.githubusercontent.com/assets/5438317/15146055/c3df1abc-16eb-11e6-8dc3-192319dd7093.jpg)
 
