@@ -1,5 +1,8 @@
 # Troubleshooting
 
+### Out of memory error in build (works fine in editor?)
+Make sure you build x64 (64bit bit exe), instead of 32bit.
+
 ### Android pointsize doesnt work?
 Adjusting android material(shader) pointsize is not visible in the editor, only in builds.<br>
 If start unity with commandline params: -force-glgore or -force-gles, then it might work in editor too.<br>
