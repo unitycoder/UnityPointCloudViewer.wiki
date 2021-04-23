@@ -139,7 +139,9 @@ sample3201.pct = filename<br>
 
 -------------------
 ### ANIMATED BREKEL OUTPUT .BIN FORMAT (3) ###
+
 https://brekel.com/brekel-pointcloud-v3/
+Format 3 supports file streaming.
 
 ### HEADER ###
 - byte version (3 for new brekel data)
