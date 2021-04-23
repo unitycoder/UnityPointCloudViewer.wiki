@@ -151,25 +151,27 @@ Format 3 supports file streaming.
 - int32[] pointsPerFrame (array of how many points for each frame)
 
 ### DATA ###
-- _(frame n)_
+_(frame n)_
 - float x
 - float y
 - float z
-- (repeat for all points for this frame)
+- _(repeat for all points for this frame)_
 - float R (optional)
 - float G (optional)
 - float B (optional)
-- (repeat for all colors for this frame)
-- _(frame n+1)_
+- _(repeat for all colors for this frame)_
+
+_(frame n+1)_<br>
 - float x
 - float y
 - float z
-- (repeat for all points for this frame)
+- _(repeat for all points for this frame)_
 - float R (optional)
 - float G (optional)
 - float B (optional)
-- (repeat for all colors for this frame)
-- _(repeat all frames)_
+- _(repeat for all colors for this frame)_
+
+_(repeat all frames)_
 
 -------------------
 
