@@ -5,7 +5,8 @@ These meshes can be used in mobile devices, webgl (also Oculus Quest).
 *but you cannot have many millions of points visible, its too slow. (so need to adjust view distance, and use split 2 grid)
 
 ## Settings
-![PointCloud2Mesh](https://cloud.githubusercontent.com/assets/5438317/15146055/c3df1abc-16eb-11e6-8dc3-192319dd7093.jpg)
+![image](https://user-images.githubusercontent.com/5438317/123087389-26880f80-d42d-11eb-934e-51217ea339fd.png)
+
 
 ### Point Cloud source file
 - Point Cloud input file that you want to convert into binary point cloud
@@ -21,7 +22,9 @@ These meshes can be used in mobile devices, webgl (also Oculus Quest).
 - Add Manual Offset : You can also add manual offset, that value is subtracted from XYZ data
 
 ### Advanced Settings
-- Optimize points : Sorts point by X axis, so that mesh pieces get culled from view better *But not recommended yet, because in some cases the points lose lots of precision when they are sorted
+- Add Meshes to current scene : Disable this if you convert heavy clouds (because unity can hang with large amount of meshes), so meshes are saved as assets only (not added to scene automatically)
+- Sort points in X axis : Sorts point by X axis, so that mesh pieces get culled from view better *But not recommended yet, because in some cases the points lose lots of precision when they are sorted(?)
+- Split to Grid: Splits meshes into grid cells, so that they get culled better (try with lods enabled too)
 - Create LODS : Experimental features, creates LOD meshes with less points (but lods are not grouped yet, so it doesn't decrease draw calls.. just less vertices on screen)
 - Decimate points : Removes every Nth point *You should rather use real point cloud filtering tools to create evenly distributed points (like the filters in Catia)
 
