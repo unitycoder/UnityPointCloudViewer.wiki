@@ -4,7 +4,7 @@
 New opensource converter is being worked on here https://github.com/unitycoder/PointCloudConverter
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.73b](https://www.dropbox.com/s/4rvfpql3o38f7lo/PointCloudConverter173b.zip?dl=0): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.73b](https://www.dropbox.com/s/4rvfpql3o38f7lo/PointCloudConverter173b.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
