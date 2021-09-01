@@ -4,7 +4,7 @@
 New opensource converter is being worked on here https://github.com/unitycoder/PointCloudConverter
 
 ## LAS/LAZ CONVERTER (Recommended)
-[LasConverter 1.73b](https://www.dropbox.com/s/4rvfpql3o38f7lo/PointCloudConverter173b.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+[LasConverter 1.74](https://www.dropbox.com/s/7i6ezo1yelwwl70/PointCloudConverter174.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
     > LasConverter ?
 Display available parameters
@@ -28,6 +28,10 @@ converts into v3 format with gridsize 15meters, autooffset, axis flip, keep only
 ### Notes
 - Usage, run this application from Command Prompt window (not by directly double clicking .exe)
 - You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
+
+### Release Notes LASConverter (v1.74)
+- Fixed batch uncleared nodes (added extra data to files)
+- https://www.dropbox.com/s/7i6ezo1yelwwl70/PointCloudConverter174.zip?dl=1
 
 ### Release Notes LASConverter (v1.73b)
 - allow gridsize smaller than 0.5 (up to 0.01) *but not tested if using values smaller than 1 create other issues
