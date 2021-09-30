@@ -6,24 +6,31 @@ New opensource converter is being worked on here https://github.com/unitycoder/P
 ## LAS/LAZ CONVERTER (Recommended)
 [LasConverter 1.74](https://www.dropbox.com/s/7i6ezo1yelwwl70/PointCloudConverter174.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
-    > LasConverter ?
-Display available parameters
+----
+Displays available parameters
 
-    > LasConverter -input=yourfile.las 
+    > LasConverter ?
+----
 converts file to v2 and saves into same folder as input file (with *.ucpc extension)
 
-    > LasConverter -input=yourfile.las -output=c:/data/myfolder/
+    > LasConverter -input=yourfile.las 
+----
 converts, and outputs into that folder (with same filename.ucpc extension)
 
-    > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
+    > LasConverter -input=yourfile.las -output=c:/data/myfolder/
+----
 converts, scales, and reads only first 10000 points (good for testing if scale is correct)
 
-    > LasConverter.exe -version=3 -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
+    > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
+----
 converts into v3 format with gridsize 10 meters and autooffset enabled
 
-    > LasConverter.exe -input="village.laz" -randomize=true -gridsize=15 -minpoints=5000 -version=3 -swap=true -pack=true -keep=10 -output=C:\Test\UnityProject\Assets\StreamingAssets\.tiles\village_packed.pcroot
+    > LasConverter.exe -version=3 -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
+----
 converts into v3 format with gridsize 15meters, autooffset, axis swap (Y<>Z), keep only every 10th point, minimum tile point count 5000
 
+    > LasConverter.exe -input="village.laz" -randomize=true -gridsize=15 -minpoints=5000 -version=3 -swap=true -pack=true -keep=10 -output=C:\Test\UnityProject\Assets\StreamingAssets\.tiles\village_packed.pcroot
+----
 
 ### Notes
 - Usage, run this application from Command Prompt window (not by directly double clicking .exe)
