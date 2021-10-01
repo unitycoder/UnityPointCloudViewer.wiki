@@ -25,11 +25,11 @@ converts, scales, and reads only first 10000 points (good for testing if scale i
 
 converts into v3 format with gridsize 10 meters and autooffset enabled
 
-    > LasConverter.exe -version=3 -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
+    > LasConverter.exe -exportformat=pcroot -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
 
 converts into v3 format with gridsize 15meters, autooffset, axis swap (Y<>Z), keep only every 10th point, minimum tile point count 5000
 
-    > LasConverter.exe -input="village.laz" -randomize=true -gridsize=15 -minpoints=5000 -version=3 -swap=true -pack=true -keep=10 -output=C:\Test
+    > LasConverter.exe -input="village.laz" -randomize=true -gridsize=15 -minpoints=5000 -exportformat=pcroot -swap=true -pack=true -keep=10 -output=C:\Test
 
 ### Available arguments
 https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments
