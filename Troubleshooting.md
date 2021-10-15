@@ -48,3 +48,6 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### V3 Tiles format cloud has missing points (or missing tiles)
 - When converting data, set -minpoints= value (its default to 500 or 1000, so any tile that has less than that points, is skipped)
+
+### V3 Tiles are loading wrongly, they appean in lines?
+- For V3 must enable -randomize=true in the converter
