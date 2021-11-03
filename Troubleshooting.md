@@ -21,6 +21,9 @@ then save as LAS 1.3/1.4 format.
 
 Need to enable [x] Allow 'unsafe' Code in Project/Player settings
 
+![image](https://user-images.githubusercontent.com/5438317/140174955-5dfeeb8e-f3de-4d36-b62f-1de7abf8a130.png)
+
+
 ### Error message when loading .bin file
 `filename.bin cannot be opened with ReadAllBytes(), it might be too large >2gb UnityEngine.Debug:LogError(Object)`
 
