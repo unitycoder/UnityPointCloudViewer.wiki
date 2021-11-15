@@ -8,3 +8,4 @@
 - GPU upload steps, 0 = upload all data in 1 frame (slower performance), 4 = spread upload in 4 frames (better performance, but tiles update slower)
 - Tile resolution can be lowered to test how it looks 1 = full resolution (but rather filter the point cloud first, before bringing into unity)
 - Using Unity 2019.1 or later, should enable useNativeArrays and releaseTileMemory (to cleanup memory if tile becomes invisible)
+- Use color packing, in the external converter its -pack=true https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments and then use V3-packed material in the viewer
