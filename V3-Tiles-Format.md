@@ -42,3 +42,6 @@ PointCloudViewerTilesDX11:
     - They are probably filtered out. In the converter, increase your grid size or reduce minimum point count.
 - Warning message: "loading more than 2GBs is unsupported"
     - Single grid cell cannot have that many points, you should reduce grid size
+
+### File structure
+- https://github.com/unitycoder/UnityPointCloudViewer/wiki/Binary-File-Format-Structure#custom-v3-tiles-pcroot-and-pct-rgb
