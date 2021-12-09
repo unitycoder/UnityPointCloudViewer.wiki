@@ -1,4 +1,9 @@
-# Steps
+# First Steps
+- First: from Project Settings/Player/ enable [x] allow unsafe code
+- Check the scenes in folder "Assets/PointCloudTools/Demos/PointCloudViewer/Scenes/"
+- For the V3 scenes, you can download sample materials from https://www.dropbox.com/s/em7s0lzum61d774/tilesample.zip?dl=1 (unzip under /Assets/StreamingAssets/.tilesample/ folder)
+
+# Converting your own data
 ### Import (raw) point cloud files into Unity Project
 - Open Unity Project
 - In the Project Window, create new folder like IMPORT/ (*or can be named anything else also, this will contain raw point cloud files, that you want to remove later)
