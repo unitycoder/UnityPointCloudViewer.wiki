@@ -11,16 +11,28 @@
 - ![image](https://user-images.githubusercontent.com/5438317/68071228-2bdca600-fd81-11e9-98da-1a544560e5ce.png)
 
 ### Viewer
-- To view cloud, use that in your PointCloudViewerDX11: 
-- ![image](https://user-images.githubusercontent.com/5438317/68071481-74955e80-fd83-11e9-94c3-3351f5ef9254.png)
+- ![image](https://user-images.githubusercontent.com/5438317/146228782-e181ae16-0b76-48d5-9b61-247b36fc6be9.png)
 - (if your output folder is inside StreamingAssets/ you dont need to use full path)
-- Adjust these settings to get more optized view
-- StartDist = Tiles that are below this distance, will be drawn with all the points
-- EndDist = Tiles that are outside this distance, will be culled (hidden)
-- Any tiles between those distance will be linearly optimized (so at halfway distance, it would display 50% of the points)
+- RootFile: yourfile.pcroot
+- LoadAtStart: Start loading cloud from Start()
+- CloudMaterial: Make sure the material has v3 name on it
+- InstantiateMaterial: Enable if you have multiple V3 tiles viewer in same scene
+- UseNativeArrays: If enabled, allows you to release tile memory (when tile is unloaded)
+- ReleaseTileMemory: Releases tile memory when tile is unloaded (requires using native arrays)
+- RenderOnlyMainCam: if you have multiple cameras, only Camera tagged as MainCamera will render these
+- StartDist: LOD fading starts from this distance (anything below if is full tile, all points will be drawn)
+- EndDist: Tiles further than this wont be visible, and tiles below this value will have less points
+- UseStrongFallOff: better than pure linear distance interpolation (more points will be dropped from far away tiles)
+- MinimumTilePointCount: Dont draw tiles with less than this many points (can help performance, if you have lots of small clouds, ideally they should had been filtered out with converter -minpoints param)
+- GPUUploadSteps: 0 no delay, 1 = 1 frame delay (the higher the value, the less lag on mainthread for GPU data upload, but then tiles take longer to appear fully)
+- TileResolution: Global tile resolution multiplier. Note: Tile point count only updates if its reloaded (goes outside of view and back)
+- UseSizeMultiplier:  Global point size adjust, not supported in all shaders
+- PointSizeMultiplier: The multiplier value
+- ForceGC: Calls garbage collection after releasing memory
 
 ### TIPS
-- Output your v3 tiles into separate folder under StreamingAssets/ with a DOT in the folder name, for example .tiles/ .anything/ (this will avoid Unity from importing those files, which can be slow with hundreds of files!)
+- Output your v3 tiles into separate folder under StreamingAssets/ with a DOT in the folder name, for example .tiles/ .anything/ (this will avoid Unity from importing those files, which can be slow with hundreds of files! *But this might not copy the file into build.)
+- Using Packed format with V3 gives best performance, remember to use v3-packed material in that case.
 
 ### KNOWN ISSUES
 - Limitation: Editor converter doesnt support LAS format for v3 conversion (use commandline LAS/LAZ tool instead https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools)
