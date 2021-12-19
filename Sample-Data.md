@@ -2,7 +2,6 @@
 
 - .ply : http://graphics.stanford.edu/data/3Dscanrep/
 - .e57 : http://www.libe57.org/data.html
-- .e57 : http://data.duraark.eu/#ifc
 - (many) : https://www.navvis.com/m6-pointclouds
 - .las : https://www.usna.edu/Users/oceano/pguth/md_help/rabat_courses/geology_lidar_sampler_lab.html
 - .lidata : https://greenvalleyintl.com/sample-data/
