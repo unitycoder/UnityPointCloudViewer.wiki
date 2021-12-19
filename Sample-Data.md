@@ -16,3 +16,5 @@
 - las : https://irap.kaist.ac.kr/dataset/download_1.html
 - ??? : https://www.a2d2.audi/a2d2/en/download.html
 - pts : https://3dcel.com/opendata/
+- e57 : https://sourceforge.net/projects/e57-3d-imgfmt/files/E57Example-data/
+- ??? : https://help.sketchup.com/en/scan-essentials-sketchup/sample-point-cloud-data
