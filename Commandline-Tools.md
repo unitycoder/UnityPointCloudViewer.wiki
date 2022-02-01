@@ -5,7 +5,8 @@
 - Example how to call las converter from unity application https://github.com/unitycoder/UnityPointCloudViewer/blob/master/Extras/Scripts/RuntimeLASConvert.cs
 
 ## LAS/LAZ CONVERTER (Recommended)
-DOWNLOAD [LasConverter 1.74](https://www.dropbox.com/s/21yy02go12nm27p/PointCloudConverter174d.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
+DOWNLOAD latest version from repository: https://github.com/unitycoder/PointCloudConverter/releases
+or DOWNLOAD [LasConverter 1.74](https://www.dropbox.com/s/21yy02go12nm27p/PointCloudConverter174d.zip?dl=1): Converts LAS/LAZ files into *.ucpc format (v2) and *.pct format (v3)
 
 ----
 Displays available parameters
