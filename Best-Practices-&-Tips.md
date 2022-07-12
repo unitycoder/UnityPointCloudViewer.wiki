@@ -9,3 +9,4 @@
 - Tile resolution can be lowered to test how it looks 1 = full resolution (but rather filter the point cloud first, before bringing into unity)
 - Using Unity 2019.1 or later, should enable useNativeArrays and releaseTileMemory (to cleanup memory if tile becomes invisible)
 - Use color packing, in the external converter its -pack=true https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments and then use V3-packed material in the viewer
+- You can use Unity Occlusion Culling to hide tiles behind objects https://docs.unity3d.com/Manual/OcclusionCulling.html
