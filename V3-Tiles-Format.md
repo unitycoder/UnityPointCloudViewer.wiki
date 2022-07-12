@@ -35,6 +35,7 @@
 - Using Packed format with V3 gives best performance, remember to use v3-packed material in that case.
 
 ### Using Unity Occlusion Culling
+- https://docs.unity3d.com/Manual/OcclusionCulling.html
 - Place Occluder meshes on scene manually (you can generate meshes from point cloud using external tools like MeshLab, CloudCompare)
 - Or place boxes/planes manually while in play mode, then take copy of your meshes before exit playmode, then paste them back
 - Assign generated meshes as [x] Occluder Static in Occlusion window <br>![image](https://user-images.githubusercontent.com/5438317/178462195-d312c54b-2100-4c15-bfe0-6ff7844d4bcd.png)
