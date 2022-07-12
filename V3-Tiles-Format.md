@@ -34,6 +34,12 @@
 - Output your v3 tiles into separate folder under StreamingAssets/ with a DOT in the folder name, for example .tiles/ .anything/ (this will avoid Unity from importing those files, which can be slow with hundreds of files! *But this might not copy the file into build.)
 - Using Packed format with V3 gives best performance, remember to use v3-packed material in that case.
 
+### Using Unity Occlusion Culling
+- Place Occluder meshes on scene manually (you can generate meshes from point cloud using external tools like MeshLab, CloudCompare)
+- Or place boxes/planes manually while in play mode, then take copy of your meshes before exit playmode, then paste them back
+- Assign those meshes as [x] Occluder Static in Occlusion window, set Bake options (for example 0.5) then hit bake
+- Important: Enable [x] Occlusion Culling in Camera
+
 ### KNOWN ISSUES
 - Limitation: Editor converter doesnt support LAS format for v3 conversion (use commandline LAS/LAZ tool instead https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools)
 - FrameRate: Loading the v3 cloud index happens in the main thread, causing some framerate issue while its parsed. (this is moved into separate thread in some coming update)
