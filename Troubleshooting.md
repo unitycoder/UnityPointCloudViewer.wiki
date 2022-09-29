@@ -54,3 +54,6 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### V3 Tiles are loading wrongly, they appean in lines?
 - For V3 must enable -randomize=true in the converter
+
+### URP : Mesh points are all in one position only? 
+- Disable SRP Batcher
