@@ -42,8 +42,9 @@
 - set Bake options (for example 0.5) <br>![image](https://user-images.githubusercontent.com/5438317/178462334-d879b49a-9cb7-4891-b068-ac773ea05de8.png)
 - Add empty gameobject with Occlusion Area component (and resize the area to fit your scene) <br> ![image](https://user-images.githubusercontent.com/5438317/178461897-f80fc2dc-a130-484a-aead-ec880eb483d1.png)
 
-- Important: Enable [x] Occlusion Culling in Camera
+- Important: Enable [x] Occlusion Culling in Camera and Occluder gameobjects need to have Opaque material
 - Hit bake, test if it works by moving camera behind some plane (so that tiles are behind it, they should get hidden when watching from scene view)
+- Now you can disable the occluder gameobjects, after bake
 
 ### KNOWN ISSUES
 - Limitation: Editor converter doesnt support LAS format for v3 conversion (use commandline LAS/LAZ tool instead https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools)
