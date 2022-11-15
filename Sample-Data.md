@@ -1,5 +1,10 @@
 ## SAMPLE DATA
 
+- ??? : https://www.usna.edu/Users/oceano/pguth/md_help/html/lidar_pt_clouds.htm
+- .e57 : http://www.merko.lv/en/demo-data
+- (many) : https://help.sketchup.com/en/scan-essentials-sketchup/sample-point-cloud-data
+- .las : https://geoslam.com/sample-data/
+- ??? : https://paperswithcode.com/datasets?mod=point-cloud
 - .ply : http://graphics.stanford.edu/data/3Dscanrep/
 - .e57 : http://www.libe57.org/data.html
 - (many) : https://www.navvis.com/m6-pointclouds
