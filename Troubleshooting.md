@@ -1,5 +1,13 @@
 # Troubleshooting
 
+### URP + Worldspace Canvas
+- Check https://github.com/unitycoder/UnityPointCloudViewer/issues/137
+- And https://github.com/unitycoder/UnityPointCloudViewer/issues/125
+
+### Points are duplicated (can see them in scene window, at other location)
+- See URP issue above
+- Or, test disabling other plugins from scene (like Graphy, or anything that uses UI or separate cameras for rendering)
+
 ### Out of memory error in build (works fine in editor?)
 Make sure you build x64 (64bit bit exe), instead of 32bit.
 
