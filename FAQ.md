@@ -6,15 +6,6 @@
 - Yes.
 - For mobile vr devices, you can use point mesh converter (not the DX11 viewer)
 
-### I converted point cloud, but cannot see anything on screen?
-- Check if your Unity titlebar has text "`<DX11>`", if it says "`<DX11 on DX10GPU>`" that won't work
-- Also set your Camera background to white, just in case the points are black
-- Points can also far away from view, try using (x) AutoOffset near 0,0,0
-- Points might be scaled too much (so they become one single point in scene), try without scaling or with different values
-
-### Mesh PointSize doesn't work in DX11 mode ###
-- You need to download the custom DX11 versions, [more info here](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Point-Size-with-DX11)
-
 ### Does it work with Oculus?
 - Yes (tested with DK1 and DK2) *Should work the same way with CV1
 
