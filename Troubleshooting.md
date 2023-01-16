@@ -65,3 +65,12 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### URP : Mesh points are all in one position only? 
 - Disable SRP Batcher
+
+### I converted point cloud, but cannot see anything on screen?
+- Check if your Unity titlebar has text "`<DX11>`", if it says "`<DX11 on DX10GPU>`" that won't work
+- Also set your Camera background to white, just in case the points are black
+- Points can also far away from view, try using (x) AutoOffset near 0,0,0
+- Points might be scaled too much (so they become one single point in scene), try without scaling or with different values
+
+### Mesh PointSize doesn't work in DX11 mode ###
+- You need to download the custom DX11 versions, [more info here](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Point-Size-with-DX11)
