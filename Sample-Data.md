@@ -25,3 +25,4 @@
 - ??? : https://help.sketchup.com/en/scan-essentials-sketchup/sample-point-cloud-data
 - e57 : https://shop.leica-geosystems.com/blk360-dataset-downloads
 - EPT : https://usgs.entwine.io/
+- LAZ : https://paituli.csc.fi/download.html (Finland scans)
