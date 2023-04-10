@@ -11,6 +11,7 @@
 - [Supported Import Formats](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats)
 
 ### Using external tools
+- [Exporting from CloudCompare](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Converting-Points-Clouds-with-CloudCompare)
 - [Exporting from Faro Scene LT](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Exporting-from-Faro-Scene-LT)
 - [Exporting from Metashape](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Exporting-files-with-Metashape)
 - [List of external Tools](https://github.com/unitycoder/UnityPointCloudViewer/wiki/External-Tools)
