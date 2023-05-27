@@ -13,11 +13,10 @@ https://www.dropbox.com/s/hg3bye9qjodgap3/uPointCloudTools14.zip?dl=0
 ### Viewing generated .bin file
 
 - Copy your.bin file to unity project, for example Assets/StreamingAssets/your.bin
-- Open BinaryViewerDX11.scene (from PointCloudTools/PointCloudBinaryViewerDX11/Scenes)
-- Select "@BinaryViewer" gameobject from scene
+- Open example scene: Assets/PointCloudTools/Demos/PointCloudViewer/Sample-AnimatedPointCloudPlayer.unity
+- Select "@Brekelplayer" gameobject from scene:
     - Set your file path into FileName - field, for example "StreamingAssets/your.bin"
-    - Toggle [x] Is Animated, to play animated cloud
-    - Check that you have some proper DX11 material attached to @BinaryViewer, CloudMaterial-field (for example "PointCloudColorSizeDX11v2.mat")
+    - Disable "[ ] use large file streaming"
 - Hit play to test
 
 *Viewer version v2.50 and later, you can try disabling [ ] padding here, and enabling [x] Limited Memory. (to have smaller output file)
