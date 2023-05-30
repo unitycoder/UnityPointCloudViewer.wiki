@@ -1,10 +1,11 @@
 # First Steps
-- First: from Project Settings/Player/ enable [x] allow unsafe code
+- Import PointcloudViewer plugin into your Project (from Asset Store window, or from Package Manager in the more recent Unity versions)
+- From v2.50 forward, you need to enable "[x] Allow Unsafe", from Player Settings (Edit/Project settings/Player..)
 - Check the scenes in folder "Assets/PointCloudTools/Demos/PointCloudViewer/Scenes/"
 - For the V3 scenes, you can download sample materials from https://www.dropbox.com/s/em7s0lzum61d774/tilesample.zip?dl=1 (unzip under /Assets/StreamingAssets/.tilesample/ folder)
 
 # Converting your own data
-### Import (raw) point cloud files into Unity Project
+### Copy (raw) point cloud files into Unity Project folder
 - Open Unity Project
 - In the Project Window, create new folder like IMPORT/ (*or can be named anything else also, this will contain raw point cloud files, that you want to remove later)
 - Using Windows Explorer, Drag & Drop your point cloud files into this folder (you can do this inside Unity, or outside Unity by going into that folder)
@@ -15,10 +16,8 @@
 _- Tips: I'd recommend using some special folder naming, that is ignored from GIT/version control systems, so that your huge point cloud files are not saved to version control_
 
 ### Converting Point Cloud (for viewing inside Unity)
-- Import PointcloudViewer plugin into your Project (from Asset Store window, or from Package Manager in the more recent Unity versions)
-- From v2.50 forward, you need to enable "[x] Allow Unsafe", from Player Settings (Edit/Project settings/Player..)
-- select Window/PointCloudTools/Convert PointCloud to Binary (DX11)
-- Drag&Drop your point cloud file from Project window (for example that IMPORT/ folder) into the "Point Cloud source file" field
+- Select Window/PointCloudTools/Convert PointCloud to Binary (DX11)
+- Drag&Drop your point cloud file from Project window (for example from your Assets/IMPORT/ folder) into the "Point Cloud source file" field
 - Example: Drag & Dropping file from Project into converter window
 - ![image](https://user-images.githubusercontent.com/5438317/77539831-aa5def80-6eaa-11ea-8655-d2c1f9f6584d.png)
 - Adjust Converter settings, at least select correct import format from the dropdown menu
@@ -42,3 +41,6 @@ _- Tips: I'd recommend using some special folder naming, that is ignored from GI
 - Click "Convert to meshes" button
 - Select output folder, wait for conversion..done
 - Meshes are also added to the current open scene
+
+### NOTES
+- For LAZ you should use external converter, its better: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools
