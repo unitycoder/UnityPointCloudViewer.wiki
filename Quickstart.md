@@ -13,7 +13,7 @@
 - ![image](https://user-images.githubusercontent.com/5438317/77539520-30c60180-6eaa-11ea-9c2a-4ca99dba5ba7.png)
 - Example: Import folder in Assets folder, with point cloud file dropped in (viewer in Explorer)
 - ![image](https://user-images.githubusercontent.com/5438317/77539605-594dfb80-6eaa-11ea-86a4-1cab638fe048.png)
-_- Tips: I'd recommend using some special folder naming, that is ignored from GIT/version control systems, so that your huge point cloud files are not saved to version control_
+- Tips: I'd recommend using some special folder naming, that is ignored from GIT/version control systems, so that your huge point cloud files are not saved to version control_
 
 ### Converting Point Cloud (for viewing inside Unity)
 - Select Window/PointCloudTools/Convert PointCloud to Binary (DX11)
