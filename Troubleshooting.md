@@ -1,5 +1,8 @@
 # Troubleshooting
 
+### Varjo VR issues with point cloud
+- https://github.com/unitycoder/UnityPointCloudViewer/issues/142
+
 ### URP + Worldspace Canvas
 - Check https://github.com/unitycoder/UnityPointCloudViewer/issues/137
 - And https://github.com/unitycoder/UnityPointCloudViewer/issues/125
