@@ -4,6 +4,8 @@ Converts point cloud into Unity mesh gameobjects (using point rendering).
 These meshes can be used in mobile devices, webgl (also Oculus Quest).
 *but you cannot have many millions of points visible, its too slow. (so need to adjust view distance, and use split 2 grid)
 
+Supported import formats: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats#mesh-converter
+
 ## Settings
 ![image](https://user-images.githubusercontent.com/5438317/123087389-26880f80-d42d-11eb-934e-51217ea339fd.png)
 
