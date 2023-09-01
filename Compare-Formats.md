@@ -3,11 +3,11 @@
 |---|---|---|---|---|
 |Max. point count|<178 million|<178 million|Unlimited*1|Unlimited*1|
 |VR (desktop)|✅|✅|✅|✅|
-|VR (mobile)|||||
+|VR (mobile)|❌|❌|❌||
 |WebGL|❌|❌|❌|✅|
-|Android (mobile)||||✅|
-|iOS (mobile)||||✅|
-|Mac (metal)|||||
+|Android (mobile)|❌|❌|❌|✅|
+|iOS (mobile)|❌|❌|❌|✅|
+|Mac (metal)|❓|❓|❓|❓|
 |Linux|❓|❓|❓|❓|
 |LOD|||✅*2|✅|
 |BiRP|✅|✅|✅|✅|
