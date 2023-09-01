@@ -3,6 +3,7 @@
 |---|---|---|---|---|
 |Max. point count|<178 million|<178 million|Unlimited*1|Unlimited*1|
 |VR (desktop)|✅|✅|✅|✅|
+|VR (mobile)|||||
 |WebGL|❌|❌|❌|✅|
 |Android (mobile)||||✅|
 |iOS (mobile)||||✅|
