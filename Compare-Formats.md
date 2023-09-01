@@ -2,7 +2,7 @@
 || V1 (.bin) | V2 (.ucpc) | V3 (.pcroot/.pct/.rgb) | Point Mesh|
 |---|---|---|---|---|
 |Max. point count|<178 million|<178 million|Unlimited*1|Unlimited*1|
-|VR|✅|✅|✅|✅|
+|VR (desktop)|✅|✅|✅|✅|
 |WebGL|❌|❌|❌|✅|
 |Android (mobile)||||✅|
 |iOS (mobile)||||✅|
