@@ -5,7 +5,8 @@
 - Example how to call las converter from unity application https://github.com/unitycoder/UnityPointCloudViewer/blob/master/Extras/Scripts/RuntimeLASConvert.cs
 
 ## LAS/LAZ CONVERTER (Recommended)
-DOWNLOAD latest version from repository: https://github.com/unitycoder/PointCloudConverter/releases
+
+- Download latest version at https://github.com/unitycoder/PointCloudConverter/releases
 ----
 Displays available parameters
 
