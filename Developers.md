@@ -9,7 +9,7 @@ See also [Binary Format Structure](https://github.com/unitycoder/UnityPointCloud
 ## *.ucpc (v2) Exporter Examples
 
 ### Using C#
-(WIP)
+- Check example application for exporting V2 files https://github.com/unitycoder/PointCloudConverter
 
 ### Using C++
 (WIP)
@@ -19,7 +19,7 @@ See also [Binary Format Structure](https://github.com/unitycoder/UnityPointCloud
 ## *.tiles (v3) Exporter Examples
 
 ### Using C#
-(WIP)
+- Check example application for exporting V3 files https://github.com/unitycoder/PointCloudConverter
 
 ### Using C++
 (WIP)
