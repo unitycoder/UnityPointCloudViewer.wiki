@@ -17,7 +17,7 @@
 ||||||
 ||||||
 
-*1: "unlimited" in sense that you could have terabytes of converted data on your hard disk (or converted as mesh prefabs) and load on demand, but cannot have unlimited points visible at the same time!
+*1: "unlimited" in sense that you could have terabytes of converted data on your hard disk (or converted as mesh prefabs) and load on demand, **but cannot have unlimited points visible at the same time!**
 
 *2: Lod for V3 viewer reduces visible points per tile, based on distance
 
