@@ -52,11 +52,19 @@
 - Issue: While v3 cloud is loading, not all tiles appear after they have loaded, until whole cloud has finished loading, where culling information gets force refreshed. (This is due to culling information not updating unless the tile goes outside-and-back to view)
 - Memory usage: Whole cloud is still loaded into memory (even if the tile is not visible). This will be later updated into on-demand loader (load points for tile only when needed)
 
-### API
+### API (public methods)
 PointCloudViewerTilesDX11:
 - public Bounds GetBounds() : returns whole cloud bounds
 - public Vector3 GetOffset() : returns offset used in converter (value before scaling)
 - public int GetTotalPointCount() : returns total pointcount for the whole cloud
+- public int GetVisibleTileCount() : returns visible tiles count
+- public long GetVisiblePointCount() : returns total visible point count
+- public Bounds[] GetAllTileBounds() : returns all tile bounds
+- public Vector4[] GetCullingSpheres() : returns culling spheres X,Y,Z,Radius
+- public bool InitIsReady() : returns true if init is done (viewer has finished initialization, creating culling spheres etc.)
+- public int GetLoadQueueCount() : returns how many tiles still in the load queue
+- public void RunGetPointsInsideBoxThread(Transform box) : returns points inside box, using another thread *experimental
+- public void GetPointsInsideBox(object bounds) : returns points inside box *experimental
 
 ### Converter Window
 ![image](https://user-images.githubusercontent.com/5438317/68548138-561e0b80-03f2-11ea-98a6-f44d22a31efa.png)
