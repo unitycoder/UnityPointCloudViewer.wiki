@@ -63,6 +63,7 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### Cannot see points
 - If you are using DX12 mode, its not supported in most shaders
+- Make sure your point cloud gets scaled and offset near 0,0,0 (otherwise it might be too far to see/find) or too big (if data is millimeters and its not scaled to unity meters)
 
 ### V3 Tiles format cloud has missing points (or missing tiles)
 - When converting data, set -minpoints= value (its default to 500 or 1000, so any tile that has less than that points, is skipped)
