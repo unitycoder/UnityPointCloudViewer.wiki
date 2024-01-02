@@ -2,7 +2,7 @@
 
 ### Problems loading point clouds at Runtime
 - Try using file extensions that match the data: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats
-- So if your data is "XYZRGB", use "filename.XYZRGB" (default method for detecting file formats is using file extension)
+- So if your data is "XYZRGB", use "filename.xyzrgb" (default method for detecting file formats is using file extension)
 
 ### Varjo VR issues with point cloud
 - https://github.com/unitycoder/UnityPointCloudViewer/issues/142
