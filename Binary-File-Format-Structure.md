@@ -75,19 +75,19 @@
 ### HEADER ###
 `1|4|2155617|-28.617|-0.514445|-1.03455|29.9256|1.26955|86.51015|0.680891|90.6809|0|2`
 <br>
-1 = version (1 = original, 2 = packed v3 format)<br>
-4 = grid size<br>
-2155617 = total point count<br>
--28.617 = cloud boundsMinX<br>
--0.514445 = cloud boundsMinY<br>
--1.03455 = cloud boundsMinZ<br>
-29.9256 = cloud boundsMaxX<br>
-1.26955 = cloud boundsMaxY<br>
-86.51015 = cloud boundsMaxZ<br>
-0.680891 = auto-offset X<br>
-90.6809 = auto-offset Y<br>
-0 = auto-offset Z<br>
-2 = packMagic value (optional, comes from commandline tools if use packMagic value. Its used for adjusting float packing to avoid errors in large tiles. Example: If your gridsize is 500, use 2 for packmagic)<br>
+1 = version (int) (1 = original, 2 = packed v3 format)<br>
+4 = grid size (float)<br>
+2155617 = total point count (long)<br>
+-28.617 = cloud boundsMinX (float)<br>
+-0.514445 = cloud boundsMinY (float)<br>
+-1.03455 = cloud boundsMinZ (float)<br>
+29.9256 = cloud boundsMaxX (float)<br>
+1.26955 = cloud boundsMaxY (float)<br>
+86.51015 = cloud boundsMaxZ (float)<br>
+0.680891 = auto-offset X (float)<br>
+90.6809 = auto-offset Y (float)<br>
+0 = auto-offset Z (float)<br>
+2 = packMagic value (float) (optional, comes from commandline tools if use packMagic value. Its used for adjusting float packing to avoid errors in large tiles. Example: If your gridsize is 500, use 2 for packmagic)<br>
 <br>
 ### DATA ###
 `sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845|1|2|3`
