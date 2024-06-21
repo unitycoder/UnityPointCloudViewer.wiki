@@ -25,6 +25,7 @@
 
 ### Does this Support URP (Universal Render Pipeline)
 - Partially yes, command buffer rendering doesnt work yet and some shaders (that use lights/shadows, wont work)
+- You need to add custom pass: https://github.com/unitycoder/UnityPointCloudViewer/issues/126
 
 ### Does this Support HDRP (High Definition Render Pipeline)
 - Not tested, but should work the same way as URP, since URP/HDRP now support OnRenderObject()
