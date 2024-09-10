@@ -80,5 +80,8 @@ Check if your data uses commas instead of dots (only dots are supported)
 - Points can also far away from view, try using (x) AutoOffset near 0,0,0
 - Points might be scaled too much (so they become one single point in scene), try without scaling or with different values
 
-### Mesh PointSize doesn't work in DX11 mode ###
+### Mesh PointSize doesn't work in DX11 mode
 - You need to download the custom DX11 versions, [more info here](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Point-Size-with-DX11)
+
+### Webgl mesh points are not visible
+- Use "UnityCoder/PointCloud/Mesh/AndroidColorSize" shader for webgl (shader is in "PointCloudViewerPro\Assets\PointCloudTools\Shaders\Mesh\Mobile\" -folder)
