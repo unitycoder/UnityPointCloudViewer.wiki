@@ -72,7 +72,7 @@ Check if your data uses commas instead of dots (only dots are supported)
 - For V3 must enable -randomize=true in the converter
 
 ### URP : Mesh points are all in one position only? 
-- Disable SRP Batcher
+- Disable SRP Batcher (from urp renderer, enable show additional options: https://docs.unity3d.com/Manual/SRPBatcher.html )
 
 ### I converted point cloud, but cannot see anything on screen?
 - Check if your Unity titlebar has text "`<DX11>`", if it says "`<DX11 on DX10GPU>`" that won't work
