@@ -85,3 +85,6 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### Webgl mesh points are not visible
 - Use "UnityCoder/PointCloud/Mesh/AndroidColorSize" shader for webgl (shader is in "PointCloudViewerPro\Assets\PointCloudTools\Shaders\Mesh\Mobile\" -folder)
+
+### Point cloud doesnt appear when i press play
+- Check console for errors (if there are errors and you have "break on error", it stops playing and cloud wont load)
