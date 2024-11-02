@@ -24,8 +24,8 @@
 - Point Mesh version works, use android point shader
 
 ### Does this Support URP (Universal Render Pipeline)
-- Partially yes, command buffer rendering doesnt work yet and some shaders (that use lights/shadows, wont work)
-- You need to add custom pass: https://github.com/unitycoder/UnityPointCloudViewer/issues/126
+- Partially yes, command buffer rendering doesn't work yet and some shaders (that use lights/shadows, wont work)
+- You need to add custom pass if have any issues: https://github.com/unitycoder/UnityPointCloudViewer/issues/126
 
 ### Does this Support HDRP (High Definition Render Pipeline)
-- Not tested, but should work the same way as URP, since URP/HDRP now support OnRenderObject()
+- Some features might work, but if not, use these custom render passes: https://github.com/unitycoder/UnityPointCloudViewer/issues/105
