@@ -1,8 +1,11 @@
 ### Commandline Tools
 
 ### Notes
-- New opensource converter is being worked on here https://github.com/unitycoder/PointCloudConverter
+- New opensource converter: https://github.com/unitycoder/PointCloudConverter
 - Example how to call las converter from unity application https://github.com/unitycoder/UnityPointCloudViewer/blob/master/Extras/Scripts/RuntimeLASConvert.cs
+
+## LAS/LAZ TO GLB (GLTF MESH) Converter
+- If you already own this PointCloud viewer plugin, you get 50% discount on this converter plugin https://las2gltf.kelobyte.fi/
 
 ## LAS/LAZ CONVERTER (Recommended)
 
