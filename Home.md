@@ -3,6 +3,7 @@
 - [Terminology](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Terminology)
 - [Importing Stanford Dragon](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Tutorial:-Import-Stanford-Dragon-Point-Cloud)
 - [Using with VR devices](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Using-with-VR-Devices)
+- [URP and HDRP](https://github.com/unitycoder/UnityPointCloudViewer/wiki/SRP-(URP-&-HDRP))
 
 ### Converter options
 - [PointCloud2Binary settings](https://github.com/unitycoder/UnityPointCloudViewer/wiki/PointCloud2Binary)
