@@ -8,7 +8,7 @@ or my custom script to only convert standard materials inside PointCloudConverte
 
 ## Setup for URP
 - Install URP
-- Enable URP in Project Settings/Graphics/ , assign "URP Asset" to SRP pipeline setting field
+- Enable URP in Project Settings/Graphics/, assign "URP Asset" to SRP pipeline setting field
 - You only need to do next steps, IF you want to use VR or you have WorldSpaceCanvas in the scene (or other rendering issue with URP)
 - Open V3 sample scene: Assets\PointCloudTools\Demos\PointCloudViewer\Scenes\PointCloud-TilesViewerV3.unity
 - From inspector Enable SRP: [x] Use URP Custom Pass
@@ -21,6 +21,15 @@ or my custom script to only convert standard materials inside PointCloudConverte
 
 ## Setup for HDRP
 - Install HDRP
+- Enable HDRP in Project Settings/Graphics/, assign "HDRenderPipelineAsset" to SRP pipeline setting field
+- Open V3 sample scene: Assets\PointCloudTools\Demos\PointCloudViewer\Scenes\PointCloud-TilesViewerV3.unity
+- From inspector Enable SRP: [x] Use HDRP Custom Pass
+- Select MainCamera
+- Add "CustomPassVolume" component
+- In custom volume, Press + and add "PointCloudCustomPassHDRPV3" (this is for V3 viewer)
+- Press + to Add Viewers and assign "@TilesViewer V3" to that field (you can assign multiple viewers here)
+- Press Play!
+
 
 ### Troubleshooting SRP's
 - Error spam like:
