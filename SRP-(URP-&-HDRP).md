@@ -1,6 +1,10 @@
 In version 2.96 and later, URP and HDRP rendering is included with the plugin.
 Check **PointCloudTools/SRP/** folder for the SRP assets.
 
+For earlier versions, use these:
+- URP https://github.com/unitycoder/UnityPointCloudViewer/issues/126
+- HDRP https://github.com/unitycoder/UnityPointCloudViewer/issues/105
+
 In some sample scenes, standard materials are used for boxes/spheres, you need to convert them into URP/HDRP materials.
 You can use Unitys own  **Windows > Rendering > Material Converter**
 or my custom script to only convert standard materials inside PointCloudConverter/ folder:
