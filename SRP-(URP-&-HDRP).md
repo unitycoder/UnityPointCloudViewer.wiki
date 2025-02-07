@@ -34,6 +34,9 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - Press + to Add Viewers and assign "@TilesViewer V3" to that field (you can assign multiple viewers here)
 - Press Play!
 
+### HDRP Images
+- ![image](https://github.com/user-attachments/assets/2a664070-69e7-449a-8213-01cf6d32b0b4)
+
 
 ### Troubleshooting SRP's
 - Error spam like:
