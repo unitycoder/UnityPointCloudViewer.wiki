@@ -14,6 +14,7 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - From inspector Enable SRP: [x] Use URP Custom Pass
 - Select **PointCloudTools/SRP/URP Asset_Renderer**
 - Click Add Renderer Feature
-- Select PointCloudCustomPassURP
+- Select PointCloudCustomPassURP from the dropdown
+- Press Play!
 
 ## Setup for HDRP
