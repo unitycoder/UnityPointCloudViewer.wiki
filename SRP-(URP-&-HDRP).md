@@ -41,6 +41,10 @@ or my custom script to only convert standard materials inside PointCloudConverte
 
 
 ### Troubleshooting SRP's
+- Cannot see Measuring line?
+- Toggle Use LineRenderer in GLDebug (in MainCamera)
+- ![image](https://github.com/user-attachments/assets/b862d19e-f078-41de-afa6-d5ad51854bf6)
+
 - Error spam like:
 ```Script attached to 'DefaultLookDevProfile' in scene '' is missing or no valid script is attached. UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)```
 - Delete those HDRP resource files if you dont use HDRP
