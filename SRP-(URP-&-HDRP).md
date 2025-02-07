@@ -21,6 +21,8 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - Select PointCloudCustomPassURP from the dropdown
 - Press Play!
 
+### URP Images
+- ![image](https://github.com/user-attachments/assets/821cddc6-ff3d-4b5a-a143-3121af9f9c00)
 
 
 ## Setup for HDRP
