@@ -23,5 +23,6 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - Install HDRP
 
 ### Troubleshooting SRP's
-    Error spam like: "Script attached to 'DefaultLookDevProfile' in scene '' is missing or no valid script is attached. UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)"
-Delete those HDRP resource files if you dont use HDRP
+- Error spam like:
+```Script attached to 'DefaultLookDevProfile' in scene '' is missing or no valid script is attached. UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)```
+- Delete those HDRP resource files if you dont use HDRP
