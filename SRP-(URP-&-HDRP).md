@@ -12,11 +12,11 @@ or my custom script to only convert standard materials inside PointCloudConverte
 
 ## Setup for URP
 - Install URP
-- Enable URP in Project Settings/Graphics/, assign "URP Asset" to SRP pipeline setting field
+- Enable URP in Project Settings/Graphics/, assign "URP Asset" to SRP pipeline setting field *Or you can use your own URP rendering asset too..
 - You only need to do next steps, IF you want to use VR or you have WorldSpaceCanvas in the scene (or other rendering issue with URP)
 - Open V3 sample scene: Assets\PointCloudTools\Demos\PointCloudViewer\Scenes\PointCloud-TilesViewerV3.unity
 - From inspector Enable SRP: [x] Use URP Custom Pass
-- Select **PointCloudTools/SRP/URP Asset_Renderer**
+- Select **PointCloudTools/SRP/URP Asset_Renderer** (or assign to your own urp rendering asset)
 - Click Add Renderer Feature
 - Select PointCloudCustomPassURP from the dropdown
 - Press Play!
