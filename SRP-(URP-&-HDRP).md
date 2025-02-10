@@ -1,4 +1,4 @@
-In **version 2.96** and later, URP and HDRP rendering is included with the plugin.
+In **version 3.00** and later, URP and HDRP rendering is included with the plugin.
 Check **PointCloudTools/SRP/** folder for the SRP assets.
 
 For earlier versions, use these:
