@@ -22,7 +22,6 @@
 - ??? : https://www.a2d2.audi/a2d2/en/download.html
 - pts : https://3dcel.com/opendata/
 - e57 : https://sourceforge.net/projects/e57-3d-imgfmt/files/E57Example-data/
-- ??? : https://help.sketchup.com/en/scan-essentials-sketchup/sample-point-cloud-data
 - e57 : https://shop.leica-geosystems.com/blk360-dataset-downloads
 - EPT : https://usgs.entwine.io/
 - LAZ : https://paituli.csc.fi/download.html (Finland scans)
