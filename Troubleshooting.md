@@ -88,3 +88,9 @@ Check if your data uses commas instead of dots (only dots are supported)
 
 ### Point cloud doesnt appear when i press play
 - Check console for errors (if there are errors and you have "break on error", it stops playing and cloud wont load)
+
+### In build, warnings about missing scripts
+> The referenced script on this Behaviour (Game Object '<null>') is missing!
+> The referenced script (Unknown) on this Behaviour is missing!
+
+If you are in BIRP, then urp and hdrp resources can be deleted. (they cause those issues).
