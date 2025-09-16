@@ -99,3 +99,7 @@ If you are in BIRP, then urp and hdrp resources can be deleted. (they cause thos
 
 - Import Unity UI package into project
 
+### Error after importing HDRP into project: Assets\PointCloudTools\SRP\HDRP\Scripts\PointCloudCustomPassHDRP-V3.cs(5,29): error CS0234: The type or namespace name 'HighDefinition' does not exist in the namespace 'UnityEngine.Rendering' (are you missing an assembly reference?)
+
+- Then need to add HDRP reference manually into that missing assembly definition file (Assets/PointCloudTools/SRP/HDRP/AssemblyDefinitionHDRP.asmdef)
+- info https://github.com/unitycoder/UnityPointCloudViewer/issues/151#issuecomment-2872558253
