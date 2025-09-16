@@ -94,3 +94,8 @@ Check if your data uses commas instead of dots (only dots are supported)
 > The referenced script (Unknown) on this Behaviour is missing!
 
 If you are in BIRP, then urp and hdrp resources can be deleted. (they cause those issues).
+
+### Error after import package: Assets\PointCloudTools\PointCloudViewerDX11\Scripts\MeasurementManagerV2.cs(4,19): error CS0234: The type or namespace name 'EventSystems' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+
+- Import Unity UI package into project
+
