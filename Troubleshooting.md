@@ -103,3 +103,7 @@ If you are in BIRP, then urp and hdrp resources can be deleted. (they cause thos
 
 - Then need to add HDRP reference manually into that missing assembly definition file (Assets/PointCloudTools/SRP/HDRP/AssemblyDefinitionHDRP.asmdef)
 - info https://github.com/unitycoder/UnityPointCloudViewer/issues/151#issuecomment-2872558253
+
+### Editor is importing lots of files (creating meta files)
+
+- Place your v3 tile files in StreamingAssets/ with dot in the foldername (so its not visible and doesnt get .meta files generated) ".mycloud/" etc.
