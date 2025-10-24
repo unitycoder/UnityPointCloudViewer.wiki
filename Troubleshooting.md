@@ -111,3 +111,7 @@ If you are in BIRP, then urp and hdrp resources can be deleted. (they cause thos
 ### My converted cloud with RGB+Intensity+Packed enabled has wrong intensity color (mostly random black and white points)
 
 Enable [x] Detect intensity range (or use [x] custom intensity), to correctly scale your intensity values for packed points.
+
+### TilesViewerV3: no points are visible (but tiles are loaded and can see bounds with [x] show debug enabled)
+
+Set "Minimum Tile Point Count" to 0 in the viewer inspector (in case your tiles have less than the default 256 points)
