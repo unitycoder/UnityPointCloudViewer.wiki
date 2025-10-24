@@ -107,3 +107,7 @@ If you are in BIRP, then urp and hdrp resources can be deleted. (they cause thos
 ### Editor is importing lots of files (creating meta files)
 
 - Place your v3 tile files in StreamingAssets/ with dot in the foldername (so its not visible and doesnt get .meta files generated) ".mycloud/" etc.
+
+### My converted cloud with RGB+Intensity+Packed enabled has wrong intensity color (mostly random black and white points)
+
+Enable [x] Detect intensity range (or use [x] custom intensity), to correctly scale your intensity values for packed points.
