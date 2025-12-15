@@ -90,7 +90,7 @@
 2 = packMagic value (float) (optional, comes from commandline tools if use packMagic value. Its used for adjusting float packing to avoid errors in large tiles. Example: If your gridsize is 500, use 2 for packmagic)<br>
 <br>
 ### DATA ###
-`sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845|1|2|3`
+`sample3201.pct|13376|-3.999089|0.3418615|4.25345|3.999676|0.78206|7.97845|1|2|3|0|0`
 <br>
 sample3201.pct = filename<br>
 13376 = tile point count<br>
@@ -103,6 +103,8 @@ sample3201.pct = filename<br>
 1 = tile cell x index (only for packed colors, otherwise 0)<br>
 2 = tile cell y index (only for packed colors, otherwise 0)<br>
 3 = tile cell z index (only for packed colors, otherwise 0)<br>
+0 = averageTimeStamp, double (if enabled)
+0 = overlapRatio, float (if enabled)
 <br>
 
 ### .PCT (Point Cloud Tile) ###
