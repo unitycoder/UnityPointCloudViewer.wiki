@@ -10,11 +10,10 @@ You can use Unitys own  **Windows > Rendering > Material Converter**
 or my custom script to only convert standard materials inside PointCloudConverter/ folder:
 **Window/PointCloudTools/Convert Materials to HDRP** and **Window/PointCloudTools/Convert Materials to URP**
 
-## Setup for URP
+## Setup for URP and TilesViewerV3
 - Install URP
 - Enable URP in Project Settings/Graphics/, assign "URP Asset" to SRP pipeline setting field *Or you can use your own URP rendering asset too..
 - You only need to do next steps, IF you want to use VR or you have WorldSpaceCanvas in the scene (or other rendering issue with URP)
-- Enable PostProcessing in MainCamera
 - Open V3 sample scene: Assets\PointCloudTools\Demos\PointCloudViewer\Scenes\PointCloud-TilesViewerV3.unity
 - From inspector Enable SRP: [x] Use URP Custom Pass
 - Select **PointCloudTools/SRP/URP Asset_Renderer** (or assign to your own urp rendering asset)
@@ -22,6 +21,7 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - Select PointCloudCustomPassURP from the dropdown
 - Disable Compatibility Mode from Project/Graphics settings (for URP)
 - Press Play!
+- *If you want to use older V2 viewer, need to modify PointCloudCustomPassURP.cs (if currently finds PointCloudViewerTilesDX11.RegisteredViewers)
 <br>*tested on 2021.3.19f1 (regular URP) & 6000.0.32f1 (uses RenderGraph)
 
 ### URP Images
