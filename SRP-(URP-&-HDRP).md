@@ -20,6 +20,7 @@ or my custom script to only convert standard materials inside PointCloudConverte
 - Select **PointCloudTools/SRP/URP Asset_Renderer** (or assign to your own urp rendering asset)
 - Click Add Renderer Feature
 - Select PointCloudCustomPassURP from the dropdown
+- Disable Compatibility Mode from Project/Graphics settings (for URP)
 - Press Play!
 <br>*tested on 2021.3.19f1 (regular URP) & 6000.0.32f1 (uses RenderGraph)
 
