@@ -1,5 +1,13 @@
 # Troubleshooting
 
+### Performance issues with V3 viewer
+- Use external converter and enable Pack colors (and use v3 material with *packed* in the name)
+- Use LODS (Start distance: points start decreasing at this distance, End distance: 0 points will be displayed after this distance)
+- Use smaller point size
+- Use smaller tile size, if your cloud is very dense in small area (the bigger the single tile, the slower it is)
+- If loading causes frame lags: Adjust GPU upload steps. Smaller value cause more frame jumps (since it has to upload data to gpu from main thread)
+larger values make it smoother, but then it takes more frames to fill data.
+
 ### Problems loading point clouds at Runtime
 - Try using file extensions that match the data: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Import-Formats
 - So if your data is "XYZRGB", use "filename.xyzrgb" (default method for detecting file formats is using file extension)
