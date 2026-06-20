@@ -114,4 +114,5 @@ Enable [x] Detect intensity range (or use [x] custom intensity), to correctly sc
 
 ### TilesViewerV3: no points are visible (but tiles are loaded and can see bounds with [x] show debug enabled)
 
-Set "Minimum Tile Point Count" to 0 in the viewer inspector (in case your tiles have less than the default 256 points)
+- in PointCloudTilesViewer inspector: Disable [x] Use URP Custom pass (if you dont have custom pass in your URP renderer)
+- Set "Minimum Tile Point Count" to 0 in the viewer inspector (in case your tiles have less than the default 256 points)
