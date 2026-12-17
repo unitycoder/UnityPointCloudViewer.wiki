@@ -1,48 +1,194 @@
 ### Commandline Tools
 
 ### Notes
-- New opensource converter: https://github.com/unitycoder/PointCloudConverter
-- Example how to call las converter from unity application https://github.com/unitycoder/UnityPointCloudViewer/blob/master/Extras/Scripts/RuntimeLASConvert.cs
+- Open-source converter: https://github.com/unitycoder/PointCloudConverter
+- Example of calling the converter from a Unity application: https://github.com/unitycoder/UnityPointCloudViewer/blob/master/Extras/Scripts/RuntimeLASConvert.cs
 
-## LAS/LAZ/PLU TO GLB (GLTF MESH) Converter
-- If you already own this PointCloud viewer plugin, you get 50% discount on this converter plugin https://las2gltf.kelobyte.fi/
+## LAS/LAZ/PLY TO GLB (GLTF MESH) Converter
+- If you already own this PointCloud viewer plugin, you get a 50% discount on this converter plugin: https://las2gltf.kelobyte.fi/
 
-## LAS/LAZ/PLY CONVERTER (Recommended)
+## LAS/LAZ/PLY/E57 CONVERTER (Recommended)
 
-- Download latest version at https://github.com/unitycoder/PointCloudConverter/releases
-----
+- Download the latest version: https://github.com/unitycoder/PointCloudConverter/releases
+- Converts point clouds to the Unity PointCloud Viewer v2 (.ucpc) or v3 (.pcroot index and .pct tiles) formats.
+- Additional export formats can be provided by installed writer plugins.
 
 ### Examples
-Displays available parameters
 
-    > LasConverter ?
+Display available parameters:
 
-converts file to v2 and saves into same folder as input file (with *.ucpc extension)
+```bat
+LasConverter.exe ?
+```
 
-    > LasConverter -input=yourfile.las 
+Convert a LAS file to v2 and save it in the same folder as the input file:
 
-converts, and outputs into that folder (with same filename.ucpc extension)
+```bat
+LasConverter.exe -input=yourfile.las
+```
 
-    > LasConverter -input=yourfile.las -output=c:/data/myfolder/
+Convert to v2 and save in an existing output folder:
 
-converts, scales, and reads only first 10000 points (good for testing if scale is correct)
+```bat
+LasConverter.exe -input=yourfile.las -output=C:/data/myfolder/
+```
 
-    > LasConverter -input=yourfile.las -scale=0.1 -limit=10000
+Scale coordinates and read only the first 10,000 points to test settings:
 
-converts into v3 format with gridsize 10 meters and autooffset enabled
+```bat
+LasConverter.exe -input=yourfile.las -scale=0.1 -limit=10000
+```
 
-    > LasConverter.exe -exportformat=pcroot -minpoints=5000 -gridsize=10 -offset=true -input=village.laz
+Convert to v3 with 10-meter tiles, a minimum of 5,000 points per tile and automatic offset:
 
-converts into v3 format with gridsize 15meters, autooffset, axis swap (Y<>Z), keep only every 10th point, minimum tile point count 5000
+```bat
+LasConverter.exe -importformat=las -exportformat=pcroot -input=village.laz -output=village.pcroot -minpoints=5000 -gridsize=10 -offset=true
+```
 
-    > LasConverter.exe -input="village.laz" -randomize=true -gridsize=15 -minpoints=5000 -exportformat=pcroot -swap=true -pack=true -keep=10 -output=C:\Test
+Convert to v3 with 15-meter tiles, randomized points, color packing, a Y/Z axis swap and only every tenth point retained:
+
+```bat
+LasConverter.exe -importformat=las -exportformat=pcroot -input=village.laz -output="C:/Test/village.pcroot" -gridsize=15 -minpoints=5000 -swap=true -pack=true -keep=10 -randomize=true
+```
+
+Convert all LAS/LAZ files in a folder into one v3 dataset, using four worker threads (if at least four processors are available) and a 4 GB per-thread memory limit:
+
+```bat
+LasConverter.exe -importformat=las -exportformat=pcroot -input="C:/Data/LAS" -output="C:/Data/Output/cloud.pcroot" -maxthreads=4 -threadmemgb=4
+```
+
+Convert a PLY or E57 file. Specify the input format explicitly:
+
+```bat
+LasConverter.exe -importformat=ply -exportformat=ucpc -input=scan.ply -output=scan.ucpc
+LasConverter.exe -importformat=e57 -exportformat=pcroot -input=scan.e57 -output=scan.pcroot
+```
+
+Import classification data and generate statistics per tile:
+
+```bat
+LasConverter.exe -importformat=las -exportformat=pcroot -input=scan.laz -output=scan.pcroot -classification=true -classstats=true
+```
+
+Automatically detect the intensity range and import intensity instead of RGB:
+
+```bat
+LasConverter.exe -input=scan.laz -rgb=false -intensity=true -customintensityrange=false -detectintensityrange=true
+```
 
 ### Available arguments
-https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments
+
+Also see https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments
+
+Use `-argument=value` syntax. Boolean arguments accept `true` or `false`. A dash in the Default column means the default is not specified here. An example value is not necessarily the default.
+
+#### Input and output
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-input=yourfile.laz` | Input file or folder (relative or absolute path). For folders, specify the import format first. | Required |
+| `-importformat=las` | Input format: LAS/LAZ, PLY or E57. Either las or laz selects the LAS/LAZ reader. | LAS/LAZ |
+| `-exportformat=ucpc` | Output format: UCPC (v2), PCROOT (v3), or a supported format provided by an installed writer plugin. | UCPC (v2) |
+| `-output=yourfile.ucpc` | Output filename or existing folder, depending on the format. For PCROOT, use an explicit output filename, e.g. cloud.pcroot. | Same folder as input for single-file UCPC |
+| `-maxfiles=10` | Process at most this many input files. Values of 0 or less mean no limit. | All files |
+
+#### Position and coordinate settings
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-offset=true` | Automatically offset coordinates near the origin. Use false to disable, or specify an explicit origin as X,Y,Z (e.g. 10,-123,0). | true |
+| `-offsetmode=min` | Auto-offset mode: min uses the minimum bounds across all input clouds; legacy uses the first cloud minimum bounds. | min |
+| `-scale=0.1` | Scale XYZ coordinates by a positive factor. | Off |
+| `-swap=true` | Swap Y and Z axes (Unity uses Y as up). | true |
+| `-invertx=true` | Invert the X axis. | - |
+| `-invertz=true` | Invert the Z axis. | - |
+
+#### Colors and classification
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-rgb=true` | Import RGB colors. | true |
+| `-intensity=false` | Import intensity data (can be used as grayscale color). | false |
+| `-classification=false` | Import classification data. | false |
+| `-customintensityrange=false` | Use the 0-65535 intensity range instead of 0-255. Cannot be combined with detectintensityrange=true. | false |
+| `-detectintensityrange=true` | Automatically detect the intensity range. Cannot be combined with customintensityrange=true. | - |
+| `-srgb=false` | Convert source sRGB colors to linear RGB. Try enabling if colors look too bright. | false |
+| `-pack=true` | Pack color data for the compatible packed viewer shader. May reduce position and color precision. PLY does not support packing. | false |
+| `-packmagic=64` | Packing adjustment value (integer, minimum 1). Adjust if packed data has precision issues. | 64 |
+| `-classstats=true` | Gather classification statistics per tile. Requires LAS/LAZ input, PCROOT output and classification=true. | - |
+
+#### Tiling (v3 PCROOT)
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-gridsize=5` | Tile size in meters; minimum 0.01. Sizes below 1 meter have not been extensively tested. | 5 |
+| `-minpoints=1000` | Discard tiles with fewer points than this integer (minimum 1). | 1000 |
+| `-usegrid=true` | Split into grid tiles. Required for PCROOT; automatically enabled for this format even if set to false. | Enabled for PCROOT |
+| `-averagetimestamp=false` | Calculate the average timestamp for each tile. | false |
+| `-checkoverlap=false` | Calculate overlapping tiles. | false |
+
+#### Point selection and ordering
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-limit=10000` | Limit the number of points read (positive integer). | Off |
+| `-skip=2` | Skip every Nth point (integer N >= 2). Cannot be combined with keep. | Off |
+| `-keep=10` | Keep only every Nth point (integer N >= 2). Cannot be combined with skip. | Off |
+| `-filter=0.1` | Keep the first point in each world-grid cell of the specified positive size (Unity units). | Off |
+| `-randomize=true` | Randomize point order for dynamic resolution in the viewer. Recommended for v3; false is also accepted. | true |
+| `-seed=42` | Set the integer random seed. | Random seed |
+
+#### Performance and logging
+
+| Argument (example) | Description | Default |
+| --- | --- | --- |
+| `-maxthreads=4` | Limit worker threads (integer or percentage, e.g. 50%). Must resolve to 1 through the available processor count. UCPC supports only 1. | - |
+| `-threadmemgb=4` | Set a per-thread memory limit in GB (positive integer; PCROOT only). | Automatic |
+| `-progress=true` | Enable or disable progress tracking. | - |
+| `-json=false` | Enable JSON-formatted logging. | false |
+| `-metadata=false` | Read header metadata and export it as a JSON file. | false |
+| `-metadataonly=false` | Read metadata only, without processing points. | false |
+| `-config=settings.txt` | Load arguments from a text file. Use as the only command-line argument (see configuration files below). | - |
+
+### Argument rules and limitations
+
+- Arguments are processed in the order given. Specify `-importformat` before a folder `-input`, and `-exportformat` and `-input` before `-output`.
+- For paths containing spaces, use quotes, for example `-input="C:/My Scans/scan.laz"`. Output directories must already exist.
+- Folder input is non-recursive and selects files matching the chosen import format. Explicitly specify `-importformat=las`, `ply` or `e57` before the folder path.
+- For a UCPC batch, pass an output folder, not a single .ucpc filename. For a PCROOT batch, an explicit output filename is required. Also specify a filename for single-file PCROOT output to avoid the parser's default .ucpc filename.
+- At least one of RGB, intensity or classification must be enabled. Intensity and classification cannot both be enabled when RGB is disabled.
+- PLY does not support intensity or classification import, or color packing. Support for individual data fields depends on the selected reader and source file.
+- Omit `-skip`, `-keep`, `-limit` and `-filter` to leave their respective filters disabled. Do not pass 0 to these arguments. Do not enable both skip and keep.
+- `-customintensityrange=true` and `-detectintensityrange=true` are mutually exclusive.
+- `-classstats=true` requires `-classification=true`, LAS/LAZ input and PCROOT output.
+- UCPC does not support multiple worker threads. For PCROOT, `-maxthreads=50%` selects half the available processors, rounded up.
+- The parser uses the system's numeric culture for grid size, manual offset and filter distance. Use the appropriate decimal separator on your system. Manual offsets are supplied as three comma-separated coordinates; integer coordinates avoid decimal-separator ambiguity.
+- For v3 export, grid tiling is automatically enabled. Randomization is recommended for viewer dynamic resolution, but the parser accepts `-randomize=false`.
+
+### Configuration files
+
+Use `-config` on its own to load a saved set of arguments. In the current command-line parser, the first token of the configuration file is skipped, so include the executable name as that token.
+
+Example `settings.txt` (one line):
+
+```text
+LasConverter.exe -importformat=las -exportformat=pcroot -input="C:/Data/LAS" -output="C:/Data/Output/cloud.pcroot" -gridsize=10 -minpoints=1000 -maxthreads=4
+```
+
+Run it with:
+
+```bat
+LasConverter.exe -config=settings.txt
+```
+
+Do not combine `-config` with additional arguments on the command line; the current parser does not merge them with file contents.
 
 ### Notes
-- Usage, run this application from Command Prompt window (not by directly double clicking .exe)
-- You might have to unblock the DLL if you get errors running this exe ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702))
+
+- Run this application from a Command Prompt or terminal rather than double-clicking the executable.
+- Help aliases: `?`, `/?`, `-?`, `help`, `-help`, `/help`.
+- You might have to unblock the DLL if you get errors running the executable ([see info](https://forum.unity.com/threads/released-point-cloud-viewer-tools.240536/page-9#post-5292702)).
+- The release notes and standalone PLY converter below are retained for older versions. For current conversions, use the open-source converter linked above.
 
 ### Release Notes LASConverter (v1.74)
 - Fixed batch uncleared nodes (added extra data to files)
